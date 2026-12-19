@@ -83,7 +83,8 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .rating-all { margin: 0; font-size: 17px; }
 .rate-me { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; }
 .rate-me span { margin-right: 6px; font-weight: 600; }
-.rate-me button { border: 0; background: none; font-size: 30px; line-height: 1; color: var(--sun); min-width: 44px; min-height: 44px; cursor: pointer; padding: 0; }
+.rate-me button { border: 0; background: none; font-size: 30px; line-height: 1; color: var(--sun); min-width: 44px; min-height: 44px; cursor: pointer; padding: 0; transition: transform .1s; }
+.rate-me button.hovering { transform: scale(1.12); }
 .who { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; }
 .who span { font-weight: 600; margin-right: 2px; }
 .who button { border: 1px solid var(--line); background: var(--card); border-radius: 99px; min-height: 40px; padding: 0 16px; font-weight: 600; cursor: pointer; }

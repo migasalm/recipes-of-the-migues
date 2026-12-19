@@ -13,6 +13,7 @@ export default function RecipeRating({ recipeId }: { recipeId: string }) {
   const [ratings, setRatings] = useState<PersonRating[]>([]);
   const [ready, setReady] = useState<boolean | null>(null);
   const [failed, setFailed] = useState(false);
+  const [hover, setHover] = useState(0);
 
   useEffect(() => {
     fetch(`/api/ratings/${recipeId}`, { cache: "no-store" })
@@ -47,10 +48,20 @@ export default function RecipeRating({ recipeId }: { recipeId: string }) {
       )}
       <WhoPicker label="Nota de" />
       {who && (
-        <div className="rate-me" role="group" aria-label={`Nota de ${who}`}>
+        <div className="rate-me" role="group" aria-label={`Nota de ${who}`} onMouseLeave={() => setHover(0)}>
           {[1, 2, 3, 4, 5].map((n) => (
-            <button key={n} type="button" aria-pressed={n <= mine} aria-label={`${n} estrela${n > 1 ? "s" : ""}`} onClick={() => rate(n)}>
-              {n <= mine ? "★" : "☆"}
+            <button
+              key={n}
+              type="button"
+              aria-pressed={n <= mine}
+              aria-label={`${n} estrela${n > 1 ? "s" : ""}`}
+              className={hover && n <= hover ? "hovering" : undefined}
+              onMouseEnter={() => setHover(n)}
+              onFocus={() => setHover(n)}
+              onBlur={() => setHover(0)}
+              onClick={() => { setHover(0); rate(n); }}
+            >
+              {n <= (hover || mine) ? "★" : "☆"}
             </button>
           ))}
         </div>
