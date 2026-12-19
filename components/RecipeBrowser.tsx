@@ -44,12 +44,13 @@ export default function RecipeBrowser({
     <>
       <header className="top">
         <div className="wrap">
-          <h1>Livro de receitas</h1>
+          <div className="top-row">
+            <h1>Livro de receitas</h1>
+            <RandomButton recipes={shown} />
+          </div>
           <p>{recipes.length} receitas, do Instagram e de blogs</p>
           <SearchBar value={query} onChange={setQuery} />
           <FilterChips filters={filters} active={filter} onPick={pick} />
-          {/* Picks from what is shown, so filter by "Asiática" first for a random Asian dish. */}
-          <RandomButton recipes={shown} />
         </div>
       </header>
       <main className="wrap">

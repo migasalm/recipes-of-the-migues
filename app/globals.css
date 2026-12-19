@@ -117,8 +117,28 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .hero-loading { height: 46vh; animation: pulse 1s ease-in-out infinite alternate; }
 @keyframes pulse { from { opacity: .6; } to { opacity: 1; } }
 
-/* Random pick */
-.random { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 14px; border: 2px dashed rgba(255,255,255,.6); background: none; color: #fff; border-radius: 14px; min-height: 52px; padding: 0 16px; font-weight: 700; font-size: 17px; cursor: pointer; text-align: left; }
-.random span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.random:hover { background: rgba(255,255,255,.12); }
+/* Random pick: button next to the title */
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.random { flex: none; display: inline-flex; align-items: center; gap: 8px; border: 0; background: #fff; color: var(--red); border-radius: 99px; min-height: 44px; padding: 0 16px; font-weight: 700; font-size: 15px; cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,.15); }
+.random:hover { transform: translateY(-1px); }
+.random:active { transform: translateY(1px); box-shadow: none; }
 .random:disabled { opacity: .5; cursor: default; }
+.random .short { display: none; }
+@media (max-width: 480px) { .random .long { display: none; } .random .short { display: inline; } .random { padding: 0 14px; } }
+
+/* Slot machine overlay */
+.slot { position: fixed; inset: 0; z-index: 50; background: rgba(20, 12, 8, .86); display: grid; place-content: center; justify-items: center; gap: 14px; padding: 16px; animation: fade .15s ease-out; }
+.slot-label { color: #fff; font: 800 26px/1 Rubik, sans-serif; margin: 0; }
+.slot-hint { color: rgba(255,255,255,.6); font-size: 14px; margin: 0; min-height: 1.2em; }
+.slot-window { width: min(86vw, 340px); height: min(110vw, 420px); overflow: hidden; border-radius: 22px; border: 4px solid var(--sun); background: #2a221d; position: relative; box-shadow: 0 0 0 6px rgba(242,179,61,.25); }
+.slot-window::before, .slot-window::after { content: ""; position: absolute; left: 0; right: 0; height: 18%; z-index: 1; pointer-events: none; }
+.slot-window::before { top: 0; background: linear-gradient(rgba(0,0,0,.35), transparent); }
+.slot-window::after { bottom: 0; background: linear-gradient(transparent, rgba(0,0,0,.35)); }
+.slot-reel { height: 100%; transition-property: transform; transition-timing-function: cubic-bezier(.15, .6, .2, 1); will-change: transform; }
+.slot-card { height: 100%; display: flex; flex-direction: column; background: var(--card); border-bottom: 3px solid var(--sun); }
+.slot-card img { width: 100%; flex: 1; object-fit: cover; display: block; background: var(--soft); min-height: 0; }
+.slot-card h2 { font-size: 20px; padding: 14px 16px 16px; color: var(--ink); }
+.slot-win { animation: win .5s ease-out; border-color: #fff; box-shadow: 0 0 0 8px var(--sun), 0 0 60px rgba(242,179,61,.8); }
+.slot-win::before, .slot-win::after { display: none; }
+@keyframes win { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
