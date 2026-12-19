@@ -6,7 +6,7 @@ import type { RecipeSummary } from "@/lib/types";
 
 type Choice = Pick<RecipeSummary, "id" | "title" | "image">;
 
-const REEL = 32; // cards on the reel; the last one is the winner
+const REEL = 45; // cards on the reel; the last one is the winner
 const SPIN_MS = 3000; // how long the reel spins
 const LAND_MS = 800; // pause on the winner before opening it
 
@@ -84,7 +84,7 @@ export default function RandomButton({ recipes }: { recipes: Choice[] }) {
             <div
               className="slot-reel"
               style={{
-                transform: spinning ? `translateY(-${((REEL - 1) / REEL) * 100}%)` : "translateY(0)",
+                transform: spinning ? `translateY(-${(REEL - 1) * 100}%)` : "translateY(0)", // the reel box is one card tall, so 100% = one card
                 transitionDuration: `${SPIN_MS}ms`,
               }}
             >

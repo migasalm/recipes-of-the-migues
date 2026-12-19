@@ -134,7 +134,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .slot-window::before, .slot-window::after { content: ""; position: absolute; left: 0; right: 0; height: 18%; z-index: 1; pointer-events: none; }
 .slot-window::before { top: 0; background: linear-gradient(rgba(0,0,0,.35), transparent); }
 .slot-window::after { bottom: 0; background: linear-gradient(transparent, rgba(0,0,0,.35)); }
-.slot-reel { height: 100%; transition-property: transform; transition-timing-function: cubic-bezier(.15, .6, .2, 1); will-change: transform; }
+.slot-reel { height: 100%; transition-property: transform; transition-timing-function: cubic-bezier(.3, .45, .3, 1); will-change: transform; }
 .slot-card { height: 100%; display: flex; flex-direction: column; background: var(--card); border-bottom: 3px solid var(--sun); }
 .slot-card img { width: 100%; flex: 1; object-fit: cover; display: block; background: var(--soft); min-height: 0; }
 .slot-card h2 { font-size: 20px; padding: 14px 16px 16px; color: var(--ink); }
