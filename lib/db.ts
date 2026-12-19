@@ -47,3 +47,74 @@ export async function deleteLog(recipeId: string, logId: string) {
   const { error } = await supabase.from("cook_logs").delete().eq("recipe_id", recipeId).eq("id", logId);
   if (error) throw error;
 }
+
+/* ---------- Ratings: one per person per recipe ---------- */
+
+export type PersonRating = { who: string; rating: number };
+
+export async function listRatings(recipeId: string): Promise<PersonRating[]> {
+  if (!supabase) return [];
+  const { data, error } = await supabase
+    .from("recipe_ratings")
+    .select("who, rating")
+    .eq("recipe_id", recipeId)
+    .order("who");
+  if (error) throw error;
+  return data as PersonRating[];
+}
+
+/** rating null removes that person's rating. */
+export async function setRating(recipeId: string, who: string, rating: number | null) {
+  if (!supabase) throw new Error("db-not-configured");
+  const q = rating
+    ? supabase.from("recipe_ratings").upsert({ recipe_id: recipeId, who, rating, updated_at: new Date().toISOString() })
+    : supabase.from("recipe_ratings").delete().eq("recipe_id", recipeId).eq("who", who);
+  const { error } = await q;
+  if (error) throw error;
+}
+
+/** Average rating per recipe, for the cards on the home page. */
+export async function ratingAverages(): Promise<Record<string, number>> {
+  if (!supabase) return {};
+  const { data, error } = await supabase.from("recipe_ratings").select("recipe_id, rating");
+  if (error) throw error;
+  const sums: Record<string, [number, number]> = {};
+  for (const r of data as { recipe_id: string; rating: number }[]) {
+    const s = (sums[r.recipe_id] ??= [0, 0]);
+    s[0] += r.rating;
+    s[1] += 1;
+  }
+  return Object.fromEntries(Object.entries(sums).map(([id, [t, n]]) => [id, Math.round((t / n) * 10) / 10]));
+}
+
+/* ---------- Notes written on the site ---------- */
+
+export type SiteNote = { id: string; who: string; text: string; created_at: string };
+
+export async function listNotes(recipeId: string): Promise<SiteNote[]> {
+  if (!supabase) return [];
+  const { data, error } = await supabase
+    .from("recipe_notes")
+    .select("id, who, text, created_at")
+    .eq("recipe_id", recipeId)
+    .order("created_at");
+  if (error) throw error;
+  return data as SiteNote[];
+}
+
+export async function addNote(recipeId: string, who: string, text: string): Promise<SiteNote> {
+  if (!supabase) throw new Error("db-not-configured");
+  const { data, error } = await supabase
+    .from("recipe_notes")
+    .insert({ recipe_id: recipeId, who, text })
+    .select("id, who, text, created_at")
+    .single();
+  if (error) throw error;
+  return data as SiteNote;
+}
+
+export async function deleteNote(recipeId: string, noteId: string) {
+  if (!supabase) throw new Error("db-not-configured");
+  const { error } = await supabase.from("recipe_notes").delete().eq("recipe_id", recipeId).eq("id", noteId);
+  if (error) throw error;
+}

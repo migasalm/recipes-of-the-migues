@@ -1,23 +1,18 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import type { CookLog } from "@/lib/types";
+import { useWho } from "@/lib/useWho";
 
-const WHO_KEY = "lr-who";
 const today = () => new Date().toISOString().slice(0, 10);
 
 export default function CookLogForm({ recipeId, onAdded }: { recipeId: string; onAdded: (l: CookLog) => void }) {
-  const [who, setWho] = useState("");
+  const [who, setWho] = useWho();
   const [date, setDate] = useState(today);
   const [rating, setRating] = useState("");
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-
-  // Remember who is using this phone.
-  useEffect(() => {
-    try { setWho(localStorage.getItem(WHO_KEY) || ""); } catch {}
-  }, []);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -35,7 +30,6 @@ export default function CookLogForm({ recipeId, onAdded }: { recipeId: string; o
       onAdded(log);
       setText("");
       setRating("");
-      try { localStorage.setItem(WHO_KEY, who); } catch {}
     } catch {
       setError("Não consegui guardar. Tenta outra vez.");
     } finally {

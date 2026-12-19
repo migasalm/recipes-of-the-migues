@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import CookLog from "@/components/CookLog";
 import Notes from "@/components/Notes";
 import RecipeBody from "@/components/RecipeBody";
+import RecipeRating from "@/components/RecipeRating";
 import { getRecipe, getRecipes } from "@/lib/recipes";
 
 export function generateStaticParams() {
@@ -29,10 +30,11 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
       <img className="hero" src={`/img/${r.image}`} alt={r.title} />
       <article className="rec">
         <h1>{r.title}</h1>
+        <RecipeRating recipeId={r.id} />
         <RecipeBody recipe={r} tickKey={r.id} />
 
         <h2>As minhas notas</h2>
-        <Notes notes={r.notes} />
+        <Notes recipeId={r.id} repoNotes={r.notes} />
 
         <h2>Quando a fizemos</h2>
         <CookLog recipeId={r.id} repoLogs={r.logs} />

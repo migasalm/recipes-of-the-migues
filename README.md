@@ -1,7 +1,7 @@
 # Livro de receitas
 
 As nossas receitas (do Instagram e de blogs), com registos de cada vez que as fazemos.
-Next.js (React) no Vercel, registos no Supabase, protegido por uma password partilhada.
+Next.js (React) no Vercel, com rating, notas e registos no Supabase, protegido por uma password partilhada.
 
 ## Estrutura
 
@@ -9,10 +9,12 @@ Next.js (React) no Vercel, registos no Supabase, protegido por uma password part
 content/recipes/<id>.json   uma receita por ficheiro (com as variantes lá dentro)
 public/img/<id>.jpg         a foto de cada receita
 app/                        páginas: / (lista), /r/[id] (receita), /login
-app/api/logs/[id]           ler / guardar / apagar registos (Supabase)
+app/api/logs/[id]           registos de cada vez que fizemos a receita (Supabase)
+app/api/notes/[id]          as nossas notas escritas no site (Supabase)
+app/api/ratings[/id]        a nota (estrelas) de cada um por receita (Supabase)
 components/                 peças da interface (cartão, filtros, ingredientes, registos…)
 lib/                        leitura das receitas, base de dados, password
-supabase/schema.sql         tabela dos registos
+supabase/schema.sql         tabelas da base de dados
 middleware.ts               pede a password antes de qualquer página
 ```
 
@@ -47,7 +49,7 @@ Antes de enviar alterações: `npm run check` (confirma que todas as receitas es
 
 ## Configuração (uma vez)
 
-1. **Supabase**: criar um projeto e correr `supabase/schema.sql` no SQL Editor.
+1. **Supabase**: criar um projeto e correr `supabase/schema.sql` no SQL Editor (pode correr-se outra vez sem problema).
 2. **Vercel**: importar este repositório (Framework: Next.js) e pôr as variáveis de ambiente:
    - `SITE_PASSWORD` – a password partilhada
    - `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` – em Supabase → Project Settings → API

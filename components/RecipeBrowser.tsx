@@ -21,6 +21,15 @@ export default function RecipeBrowser({ recipes, filters }: { recipes: RecipeSum
     } catch {}
   }, [filters]);
 
+  // Our average rating per recipe, shown on the cards.
+  const [ratings, setRatings] = useState<Record<string, number>>({});
+  useEffect(() => {
+    fetch("/api/ratings", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d) => setRatings(d.averages))
+      .catch(() => {});
+  }, []);
+
   const pick = (f: string) => {
     setFilter(f);
     try { localStorage.setItem(FILTER_KEY, f); } catch {}
@@ -43,7 +52,7 @@ export default function RecipeBrowser({ recipes, filters }: { recipes: RecipeSum
       </header>
       <main className="wrap">
         <div className="grid">
-          {shown.map((r) => <RecipeCard key={r.id} recipe={r} />)}
+          {shown.map((r) => <RecipeCard key={r.id} recipe={r} rating={ratings[r.id]} />)}
         </div>
         {shown.length === 0 && <p className="empty">Nenhuma receita encontrada.</p>}
       </main>

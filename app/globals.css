@@ -75,6 +75,25 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .log-head strong { color: var(--ink); font-size: 15px; }
 .log p { margin: 6px 0 0; white-space: pre-wrap; }
 .stars { color: var(--sun); letter-spacing: 1px; }
+.stars-small { font-size: 14px; }
+.card-rating { margin: 4px 0 0; font-size: 14px; font-weight: 600; }
+
+/* Our rating */
+.rating { margin: 12px 0 4px; display: grid; gap: 6px; }
+.rating-all { margin: 0; font-size: 17px; }
+.rate-me { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; }
+.rate-me span { margin-right: 6px; font-weight: 600; }
+.rate-me button { border: 0; background: none; font-size: 30px; line-height: 1; color: var(--sun); min-width: 44px; min-height: 44px; cursor: pointer; padding: 0; }
+.who { display: grid; gap: 6px; font-weight: 600; font-size: 14px; max-width: 340px; }
+
+/* Notes on the site */
+.notes-empty { margin: 0 0 10px; }
+.notes ul { margin: 0 0 10px; }
+.notes li { margin: 4px 0; }
+.note-who { font-size: 14px; }
+.note-del { border: 0; background: none; color: var(--mute); text-decoration: underline; cursor: pointer; font-size: 13px; padding: 0; }
+.note-form { display: flex; gap: 8px; }
+.note-form input { flex: 1; border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 10px 12px; min-height: 46px; }
 .log-del { margin-left: auto; border: 0; background: none; color: var(--mute); text-decoration: underline; cursor: pointer; font-size: 14px; min-height: 32px; }
 .log-form { display: grid; gap: 10px; border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
 .log-form .row { display: flex; flex-wrap: wrap; gap: 10px; }
