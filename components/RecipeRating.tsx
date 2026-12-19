@@ -24,14 +24,23 @@ export default function RecipeRating({ recipeId }: { recipeId: string }) {
 
   const mine = ratings.find((r) => r.who === who)?.rating ?? 0;
 
+  /** Shows the new stars straight away, then saves; puts the old ones back if saving fails. */
   const rate = async (n: number) => {
     const value = n === mine ? null : n; // tap your current star again to clear it
-    const res = await fetch(`/api/ratings/${recipeId}`, {
-      method: "PUT",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ who, rating: value }),
-    });
-    if (res.ok) setRatings((await res.json()).ratings);
+    const before = ratings;
+    const others = ratings.filter((r) => r.who !== who);
+    setRatings(value ? [...others, { who, rating: value }].sort((a, b) => a.who.localeCompare(b.who)) : others);
+    try {
+      const res = await fetch(`/api/ratings/${recipeId}`, {
+        method: "PUT",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ who, rating: value }),
+      });
+      if (!res.ok) throw new Error();
+    } catch {
+      setRatings(before);
+      alert("Não consegui guardar a nota. Tenta outra vez.");
+    }
   };
 
   if (failed) return <p className="muted">Não consegui carregar as notas (estrelas). Confirma que correste o supabase/schema.sql.</p>;

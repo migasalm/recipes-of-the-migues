@@ -22,5 +22,5 @@ export async function PUT(req: Request, { params }: Ctx) {
   if (!(PEOPLE as readonly string[]).includes(who)) return NextResponse.json({ error: "bad-who" }, { status: 400 });
   if (n !== null && !(n >= 1 && n <= 5)) return NextResponse.json({ error: "bad-rating" }, { status: 400 });
   await setRating(id, who, n);
-  return NextResponse.json({ ratings: await listRatings(id) });
+  return NextResponse.json({ ok: true });
 }
