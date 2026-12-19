@@ -1,0 +1,109 @@
+{
+  "id": "Dg2dWvMv53A",
+  "title": "Phở gà (sopa vietnamita de frango)",
+  "image": "Dg2dWvMv53A.jpg",
+  "tags": [
+    "Vietnamita",
+    "Asiática",
+    "Frango",
+    "Sopas"
+  ],
+  "estimated": "Passos inferidos",
+  "sources": [
+    {
+      "name": "@marisakapeal",
+      "url": "https://www.instagram.com/reel/Dg2dWvMv53A/"
+    }
+  ],
+  "info": [
+    "6–8 pessoas",
+    "~3 h"
+  ],
+  "warning": "A autora pôs as instruções nos comentários. Os passos aqui seguem o método dela e o da variante de baixo.",
+  "intro": "Caldo límpido de frango inteiro com cebola e gengibre tostados e especiarias de phở (anis-estrelado, canela, coentros, funcho, cravinho e cardamomo preto), com açúcar de rocha e molho de peixe.",
+  "ingredients": [
+    {
+      "group": "Caldo",
+      "items": [
+        "1 frango inteiro do campo (~2,3 kg)",
+        "Água para cobrir (e mais para escaldar)",
+        "1 cebola amarela grande cortada ao meio",
+        "1 chalota grande cortada ao meio",
+        "2 pedaços grandes de gengibre abertos ao comprido",
+        "3 c. chá de sementes de coentros",
+        "½ c. chá de sementes de funcho",
+        "4–5 anises-estrelados",
+        "1 pau de canela",
+        "3–4 cravinhos",
+        "2 cardamomos pretos ligeiramente partidos",
+        "1 pedaço grande de açúcar de rocha",
+        "1 c. chá de sal (e mais a gosto)",
+        "½ c. chá de MSG (e mais a gosto)",
+        "1 c. chá de caldo de galinha em pó (opcional)",
+        "Molho de peixe a gosto",
+        "Massa de arroz (aletria ou lisa)"
+      ]
+    },
+    {
+      "group": "Para servir",
+      "items": [
+        "Gomos de lima",
+        "Manjericão tailandês",
+        "Coentros",
+        "Rebentos de soja",
+        "Jalapeño às rodelas",
+        "Muito cebolinho",
+        "Cebola às fatias muito finas",
+        "Flocos de malagueta, sriracha, hoisin e óleo de malagueta"
+      ]
+    }
+  ],
+  "steps": [
+    "Escalda o frango: cobre-o com água, ferve 5–10 min, escorre e passa por água para tirar as impurezas.",
+    "Tosta a cebola, a chalota e o gengibre na chama, no forno ou na air fryer até ficarem bem tostados, sem queimar.",
+    "Põe o frango e os aromáticos num tacho grande, cobre com água e junta o açúcar de rocha e o sal. Leva a ferver e deixa em lume brando ~1 h, tirando sempre a espuma.",
+    "Tira o frango, deixa arrefecer, desfia a carne e volta a pôr os ossos no caldo com um pouco mais de água.",
+    "Tosta as especiarias a seco até cheirarem bem e junta-as ao caldo (num saquinho, se tiveres). Deixa mais 30–60 min.",
+    "Coa e tempera com molho de peixe, MSG, caldo em pó e sal, a gosto.",
+    "Coze a massa, põe-na nas taças com o frango, cobre com o caldo bem quente e serve com os acompanhamentos."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: phở gà da Madeline (com rabanete daikon)",
+      "sources": [
+        {
+          "name": "@madelinemehria",
+          "url": "https://www.instagram.com/reel/DZqB0YHB0Jo/"
+        }
+      ],
+      "info": [
+        "~2 h"
+      ],
+      "intro": "A mesma ideia, mais simples e com rabanete daikon e alho no caldo.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "1 frango inteiro",
+            "Cebola amarela, chalota, alho e gengibre tostados",
+            "Rabanete daikon",
+            "Sal e açúcar de rocha",
+            "Especiarias de phở tostadas",
+            "Caldo de galinha em pó e molho de peixe",
+            "Massa de phở, rebentos de soja, cebola, cebolinho, coentros e lima",
+            "Hoisin, sriracha e óleo de malagueta (opcional)"
+          ]
+        }
+      ],
+      "steps": [
+        "Põe o frango, os aromáticos tostados e o daikon num tacho grande e cobre com água. Tempera com um pouco de sal e açúcar de rocha.",
+        "Deixa em lume brando 1 h, tirando a espuma.",
+        "Tira o frango, desfia a carne e volta a pôr os ossos no caldo com um pouco mais de água.",
+        "Junta as especiarias tostadas e tempera com o caldo em pó e o molho de peixe. Deixa mais 30 min.",
+        "Coa para um tacho limpo e serve."
+      ]
+    }
+  ],
+  "logs": []
+}

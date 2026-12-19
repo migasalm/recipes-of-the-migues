@@ -1,0 +1,49 @@
+{
+  "id": "ramen-coco",
+  "title": "Ramen de frango com leite de coco",
+  "image": "ramen-coco.jpg",
+  "tags": [
+    "Asiática",
+    "Frango",
+    "Sopas",
+    "Massa"
+  ],
+  "sources": [
+    {
+      "name": "@brainrichnutritionist",
+      "url": "https://www.instagram.com/reel/Dfm8mbjN5Ty/"
+    }
+  ],
+  "info": [
+    "~2 pessoas",
+    "~25 min"
+  ],
+  "intro": "Caldo cremoso de coco com muito alho, gochujang e óleo picante, com massa ramen e frango por cima.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "Leite de coco: 100 g de creme de coco em bloco desfeito em 400 ml de água a ferver (ou ~500 ml de leite de coco)",
+        "1 cabeça de alho inteira picada",
+        "1 molho de cebolinho (guarda um pouco para decorar)",
+        "1 malagueta vermelha grande picada (não a pequena)",
+        "Óleo picante: 1 c. chá para refogar + ~1 c. sopa (a gosto)",
+        "1 c. sopa de gochujang",
+        "Algumas c. sopa de molho de soja",
+        "Massa ramen",
+        "Proteína a gosto (no vídeo, frango grelhado)",
+        "Lima, coentros e cebolinho para servir"
+      ]
+    }
+  ],
+  "steps": [
+    "Num tacho, aquece 1 c. chá de óleo picante e refoga o cebolinho, o alho e a malagueta.",
+    "Junta o gochujang, a soja, o resto do óleo picante e o leite de coco.",
+    "Deixa ferver até engrossar.",
+    "Junta a massa já cozida e cozinha 5–10 min em lume médio, para absorver o molho. Se engrossar demais, junta água.",
+    "Serve com um pouco de lima, coentros, cebolinho, óleo picante e o frango por cima."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

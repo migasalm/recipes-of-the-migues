@@ -1,0 +1,49 @@
+{
+  "id": "arroz-asas",
+  "title": "Arroz com asas de frango",
+  "image": "arroz-asas.jpg",
+  "tags": [
+    "Espanhola",
+    "Frango",
+    "Arroz"
+  ],
+  "sources": [
+    {
+      "name": "@lolisfoodies",
+      "url": "https://www.instagram.com/reel/Df7BlpMN4ED/"
+    }
+  ],
+  "info": [
+    "4 pessoas",
+    "~45 min"
+  ],
+  "intro": "Arroz caldoso de asas de frango, com alho, cebola roxa, açafrão e um pouco de cerveja ou vinho branco. Barato e fácil. Traduzida do espanhol.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "580 g de asas de frango",
+        "300 g de arroz",
+        "7 dentes de alho",
+        "1 cebola roxa picada",
+        "50 g de tomate triturado",
+        "1 L de caldo de galinha",
+        "1 copo de cerveja ou vinho branco",
+        "Azeite",
+        "Sal, colorau, açafrão, alho e cebola em pó, louro e salsa"
+      ]
+    }
+  ],
+  "steps": [
+    "Esmaga ligeiramente os alhos com pele e doura-os em azeite. Tira e reserva.",
+    "No mesmo azeite, doura as asas com sal, alho e cebola em pó, colorau e louro.",
+    "Junta a cerveja ou o vinho e deixa evaporar o álcool. Junta a cebola e cozinha até ficar macia.",
+    "Junta o tomate, o açafrão e a salsa. Descasca e esmaga os alhos reservados e junta ao refogado.",
+    "Junta o arroz e mexe para apanhar os sabores.",
+    "Junta 500 ml de caldo e cozinha em lume médio. Quando absorver, junta os outros 500 ml e cozinha até o arroz estar macio.",
+    "Acerta o sal, junta mais caldo se o quiseres mais caldoso e deixa repousar tapado uns minutos."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

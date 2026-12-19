@@ -1,0 +1,67 @@
+{
+  "id": "DTX8nXFkcg9",
+  "title": "Frango guisado à porto-riquenha (com batata e cenoura)",
+  "image": "DTX8nXFkcg9.jpg",
+  "tags": [
+    "Frango"
+  ],
+  "estimated": "Passos inferidos",
+  "sources": [
+    {
+      "name": "@jose.elcook",
+      "url": "https://www.instagram.com/reel/DTX8nXFkcg9/"
+    }
+  ],
+  "info": [
+    "4 pessoas",
+    "~1 h + marinada"
+  ],
+  "warning": "A legenda só tem os ingredientes. Os passos são os do pollo guisado clássico.",
+  "intro": "O guisado de frango da mãe do autor: coxinhas sem pele marinadas em sazón e adobo, seladas e estufadas em sofrito e molho de tomate com batata e cenoura.",
+  "ingredients": [
+    {
+      "group": "Marinada",
+      "items": [
+        "8–10 coxinhas de frango sem pele",
+        "2 c. sopa de pasta de alho",
+        "2 saquetas de sazón com urucum (achiote)",
+        "2 c. chá de adobo (tempero)",
+        "½ c. chá de pimenta preta",
+        "1 c. sopa de orégãos mexicanos (ou normais)",
+        "1 c. chá de sal",
+        "1 c. sopa de óleo"
+      ]
+    },
+    {
+      "group": "Guisado",
+      "items": [
+        "Óleo para selar",
+        "120 ml de sofrito porto-riquenho",
+        "3 folhas de louro",
+        "1 lata (~225 g) de molho de tomate",
+        "1 cubo de caldo de galinha",
+        "480 ml de água",
+        "2 batatas pequenas descascadas aos pedaços",
+        "3 cenouras aos pedaços"
+      ]
+    },
+    {
+      "group": "Para acabar",
+      "items": [
+        "Coentros",
+        "Abacate (opcional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Mistura o frango com a marinada e deixa pelo menos 30 min (melhor umas horas).",
+    "Sela o frango em óleo num tacho largo até ganhar cor.",
+    "Junta o sofrito e refoga 2–3 min.",
+    "Junta o louro, o molho de tomate, o caldo e a água. Leva a ferver.",
+    "Junta as batatas e as cenouras, tapa e deixa em lume brando ~30–35 min, até o frango estar tenro e os legumes cozidos.",
+    "Acerta o sal e serve com coentros, abacate e arroz branco."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

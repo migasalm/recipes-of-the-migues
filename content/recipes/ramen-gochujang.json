@@ -1,0 +1,60 @@
+{
+  "id": "ramen-gochujang",
+  "title": "Ramen cremoso de gochujang",
+  "image": "ramen-gochujang.jpg",
+  "tags": [
+    "Coreana",
+    "Asiática",
+    "Frango",
+    "Sopas",
+    "Massa"
+  ],
+  "sources": [
+    {
+      "name": "@lets.cook.together___",
+      "url": "https://www.instagram.com/reel/DfI7qkJg0aa/"
+    }
+  ],
+  "info": [
+    "2–3 pessoas",
+    "~25 min"
+  ],
+  "intro": "Caldo picante e cremoso de gochujang, manteiga de amendoim e leite de coco, com massa de arroz, frango picado, ovo mole e bok choy.",
+  "ingredients": [
+    {
+      "group": "Caldo",
+      "items": [
+        "1 c. sopa de óleo de sésamo",
+        "1 c. sopa de sementes de sésamo",
+        "2 c. sopa de óleo picante",
+        "2 c. sopa de gochujang",
+        "60 g de manteiga de amendoim (¼ chávena)",
+        "1 lata de leite de coco (400 ml)",
+        "~500 ml de caldo de galinha",
+        "Bok choy ou outros legumes"
+      ]
+    },
+    {
+      "group": "Para a taça",
+      "items": [
+        "Massa de arroz cozida (ou outra)",
+        "Frango picado cozinhado (ou outra proteína)",
+        "Ovos cozidos moles",
+        "Cebolinho picado",
+        "Chili crisp para regar"
+      ]
+    }
+  ],
+  "steps": [
+    "Aquece o óleo de sésamo num tacho. Junta as sementes, o óleo picante e o gochujang e mexe em lume brando.",
+    "Junta a manteiga de amendoim e mistura bem.",
+    "Junta o leite de coco e o caldo e mexe até ficar homogéneo.",
+    "Junta o bok choy e deixa ferver devagar 10–15 min.",
+    "Entretanto coze a massa como indica o pacote e escorre.",
+    "Põe a massa na taça, cobre com o caldo e junta o frango, os ovos e os legumes.",
+    "Acaba com cebolinho e chili crisp."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

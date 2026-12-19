@@ -1,0 +1,62 @@
+{
+  "id": "ragu",
+  "title": "Ragu de costela de vaca com pappardelle",
+  "image": "ragu.jpg",
+  "tags": [
+    "Italiana",
+    "Vaca",
+    "Massa",
+    "Forno"
+  ],
+  "sources": [
+    {
+      "name": "@hotplate_harry",
+      "url": "https://www.instagram.com/reel/Df-QARBpLwJ/"
+    }
+  ],
+  "info": [
+    "3–4 pessoas",
+    "~5 h (4 h no forno)",
+    "Forno 140 °C",
+    "Tacho de ferro"
+  ],
+  "intro": "Costela de vaca estufada no forno com vinho tinto e tomate até se desfazer, desfiada no molho e envolvida em pappardelle com parmesão. Comida de inverno.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "1,2–1,5 kg de costela de vaca (short ribs)",
+        "1 cebola branca picada",
+        "1 cenoura grande picada",
+        "2 talos de aipo picados",
+        "4 dentes de alho picados",
+        "Tomilho, alecrim e louro frescos",
+        "1 casca de parmesão",
+        "1 c. sopa de polpa de tomate concentrada",
+        "1 lata de tomate picado",
+        "300 ml de vinho tinto (cabernet sauvignon funciona bem)",
+        "500 ml de caldo de carne",
+        "300–400 g de pappardelle",
+        "Azeite",
+        "Parmesão ralado fino",
+        "Salsa fresca, para servir"
+      ]
+    }
+  ],
+  "steps": [
+    "Tempera a costela com sal e pimenta e sela-a com azeite num tacho de ferro em lume médio-alto, até ficar bem caramelizada de todos os lados. Reserva, mas deixa a gordura no tacho.",
+    "Baixa para lume médio e junta a cebola, a cenoura, o aipo e o alho. Deixa amolecer 3–4 min.",
+    "Junta a polpa de tomate e cozinha 2 min. Refresca com o vinho e deixa evaporar o álcool, 5–6 min.",
+    "Volta a pôr a costela, junta o tomate picado e cobre com o caldo. Junta o tomilho, o alecrim, o louro e a casca de parmesão.",
+    "Tapa e leva ao forno a 140 °C durante 4 h.",
+    "Tira a costela do tacho; deve soltar-se do osso. Desfia num tabuleiro.",
+    "Tira as ervas e a casca de parmesão do molho, volta a pôr a carne e deixa apurar 10 min.",
+    "Enquanto apura, coze a massa 2 min menos do que diz o pacote.",
+    "Acaba de cozer a massa numa frigideira em lume médio-brando com um pouco de ragu, água da cozedura e parmesão, a mexer até o molho ficar sedoso.",
+    "Serve com mais ragu por cima, parmesão e salsa."
+  ],
+  "tip": "Na lista original não aparece o tomate picado nos passos; eu juntei-o no passo 4, junto com o caldo, que é onde costuma entrar.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "DfXzMHSzixZ",
+  "title": "Queijo fresco caseiro",
+  "image": "DfXzMHSzixZ.jpg",
+  "tags": [
+    "Portuguesa",
+    "Vegetariana"
+  ],
+  "sources": [
+    {
+      "name": "@howtocookstuff",
+      "url": "https://www.instagram.com/reel/DfXzMHSzixZ/"
+    },
+    {
+      "name": "cookportuguesefood.com",
+      "url": "https://cookportuguesefood.com/queijofresco"
+    }
+  ],
+  "info": [
+    "1 queijo (forma de 10 cm)",
+    "~1 h + 1 noite no frio"
+  ],
+  "intro": "O queijo fresco português feito em casa com leite gordo e coalho: suave, parecido com ricota, ótimo em pão com sal e pimenta.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "2,4 L de leite gordo (vaca ou cabra)",
+        "½ c. chá de coalho em pó",
+        "¼ c. chá de sal + uma pitada para o topo",
+        "60 ml de água morna"
+      ]
+    },
+    {
+      "group": "Material",
+      "items": [
+        "Forma de queijo de 10 cm com furos",
+        "Pano de queijo (gaze)"
+      ]
+    }
+  ],
+  "steps": [
+    "Aquece o leite até exatamente 36 °C, mexendo para não pegar. Não deixes ferver.",
+    "Tira do lume.",
+    "Dissolve o coalho na água morna e mistura no leite.",
+    "Junta o sal e mexe.",
+    "Deixa repousar 40 min.",
+    "Por volta dos 30 min, corta a coalhada em quadrícula com uma faca.",
+    "Passa a coalhada para o pano e espreme o soro com cuidado (sem apertar muito).",
+    "Põe na forma em cima de um prato, calca bem e polvilha uma pitada de sal.",
+    "Deixa no frigorífico durante a noite e despeja o soro do prato de duas em duas horas.",
+    "Serve frio."
+  ],
+  "tip": "Acima de 36 °C o coalho deixa de funcionar, e coalho velho também não funciona. Dura cerca de uma semana no frio.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

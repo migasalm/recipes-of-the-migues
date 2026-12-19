@@ -1,0 +1,50 @@
+{
+  "id": "tom-yum",
+  "title": "Tom yum rápido",
+  "image": "tom-yum.jpg",
+  "tags": [
+    "Tailandesa",
+    "Asiática",
+    "Marisco",
+    "Sopas",
+    "Massa"
+  ],
+  "sources": [
+    {
+      "name": "@mange.ton.quartier (receita nos comentários)",
+      "url": "https://www.instagram.com/reel/DfSTDBbJk2X/"
+    }
+  ],
+  "info": [
+    "~20 min",
+    "+ 20 min de demolha da massa"
+  ],
+  "intro": "Sopa rápida com pasta de tom yum, camarão, shiitake e bok choy, sobre massa de arroz. Pouca loiça. Traduzida do francês.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "~20 camarões",
+        "1 caixa de cogumelos shiitake",
+        "1 caixa pequena de bok choy",
+        "1 c. sopa de gengibre picado",
+        "2 c. sopa de pasta de tom yum",
+        "Cebolinho (o branco para o início, o verde para o fim)",
+        "1 embalagem de caldo (~1 L) + 250–500 ml de água",
+        "Massa de arroz tipo phở",
+        "Coentros frescos"
+      ]
+    }
+  ],
+  "steps": [
+    "Demolha a massa em água fria 20 min para tirar o amido. Antes de servir, passa-a uns minutos por água a ferver.",
+    "Salteia em lume brando o gengibre e o branco do cebolinho.",
+    "Junta a pasta de tom yum e deixa cozinhar uns minutos.",
+    "Junta o caldo e a água, depois o camarão, os shiitakes e o bok choy, e deixa cozer.",
+    "Nas taças, põe a massa, a sopa por cima, coentros e o verde do cebolinho."
+  ],
+  "tip": "Dica de um comentário: põe os cogumelos primeiro e o camarão só no fim. Bastam 2–3 min a ferver para cozer, senão fica rijo.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

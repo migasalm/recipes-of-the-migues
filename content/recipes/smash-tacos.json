@@ -1,0 +1,69 @@
+{
+  "id": "smash-tacos",
+  "title": "Smash burger tacos",
+  "image": "smash-burger-tacos.jpg",
+  "tags": [
+    "Mexicana",
+    "Vaca"
+  ],
+  "sources": [
+    {
+      "name": "@ayline.ea",
+      "url": "https://www.instagram.com/reel/Dg8Ry4goPtX/"
+    },
+    {
+      "name": "receita no blog",
+      "url": "https://aylincooks.com/smash-burger-tacos/"
+    }
+  ],
+  "info": [
+    "10 tacos",
+    "~50 min"
+  ],
+  "intro": "Carne de hambúrguer espalmada diretamente na tortilha e tostada na frigideira, com cheddar, molho de hambúrguer, alface e cebola caramelizada.",
+  "ingredients": [
+    {
+      "group": "Cebola caramelizada",
+      "items": [
+        "1 cebola grande às rodelas finas",
+        "1 c. sopa de óleo"
+      ]
+    },
+    {
+      "group": "Molho de hambúrguer",
+      "items": [
+        "3 c. sopa de maionese",
+        "2 c. sopa de ketchup",
+        "1 c. chá de mostarda Dijon",
+        "1 c. sopa de água de pickles (ou vinagre de arroz)",
+        "½ c. chá de paprika",
+        "¼ c. chá de alho em pó",
+        "¼ c. chá de chili em pó (opcional)",
+        "Sal e pimenta preta q.b."
+      ]
+    },
+    {
+      "group": "Tacos",
+      "items": [
+        "700 g de carne de vaca picada (~20% de gordura)",
+        "10 tortilhas de trigo pequenas (12–15 cm)",
+        "10 fatias de queijo cheddar",
+        "~50 g de alface ripada fina",
+        "Sal e pimenta preta",
+        "Óleo para a frigideira"
+      ]
+    }
+  ],
+  "steps": [
+    "Cebola: cozinha a cebola no óleo em lume médio-brando durante 10–15 min, até ficar mole e dourada. Se pegar, junta um pouco de água.",
+    "Molho: mistura bem todos os ingredientes do molho e tempera.",
+    "Montar: divide a carne em 10 porções (~70 g). Espalma cada uma numa tortilha numa camada fina, até às bordas, e tempera. Com os dedos molhados ou papel vegetal é mais fácil.",
+    "Cozinhar: numa frigideira quente e levemente untada, cozinha os tacos com a carne virada para baixo, por lotes, durante 3–4 min, até a carne alourar e ficar cozinhada.",
+    "Vira, põe uma fatia de cheddar e cozinha mais 1–2 min, até o queijo derreter e a tortilha ficar estaladiça.",
+    "Junta molho, alface e cebola, dobra e serve logo."
+  ],
+  "tip": "Não enchas demasiado a frigideira. A carne deve chegar aos 71 °C, sem partes rosadas. Tortilhas de milho também dão, mas podem estalar ao dobrar.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": "carnitas",
+  "title": "Carnitas na slow cooker",
+  "image": "carnitas.jpg",
+  "tags": [
+    "Mexicana",
+    "Porco"
+  ],
+  "sources": [
+    {
+      "name": "@silly_baker",
+      "url": "https://www.instagram.com/reel/DgkyoV2oO2m/"
+    },
+    {
+      "name": "receita no site",
+      "url": "https://www.sillybaker.com/crockpot-carnitas/"
+    }
+  ],
+  "info": [
+    "8–10 h LOW ou 4–5 h HIGH",
+    "+ 5–7 min no grill"
+  ],
+  "intro": "Pá de porco feita lentamente com especiarias e citrinos, desfiada e passada no grill para ficar com as pontas estaladiças.",
+  "ingredients": [
+    {
+      "group": "Tempero da carne",
+      "items": [
+        "1,5–1,8 kg de pá de porco (com ou sem osso), em pedaços grandes",
+        "1 c. sopa de sal grosso",
+        "1 c. chá de pimenta preta",
+        "1 c. sopa de cominhos",
+        "1 c. sopa de chili em pó",
+        "1 c. chá de paprika fumada",
+        "1 c. chá de orégãos secos",
+        "½ c. chá de alho em pó",
+        "½ c. chá de cebola em pó"
+      ]
+    },
+    {
+      "group": "Na slow cooker",
+      "items": [
+        "1 cebola branca média picada grosseiramente",
+        "6 dentes de alho esmagados",
+        "1 laranja: o sumo e as metades espremidas",
+        "Sumo de 2 limas",
+        "120 ml de caldo de galinha",
+        "2 chipotles em molho adobo, picados"
+      ]
+    },
+    {
+      "group": "Para servir",
+      "items": [
+        "Tortilhas pequenas de trigo ou milho",
+        "Coentros e cebola branca picada",
+        "Abacate ou guacamole",
+        "Salsa ou pico de gallo",
+        "Gomos de lima"
+      ]
+    }
+  ],
+  "steps": [
+    "Mistura as especiarias e esfrega a carne toda.",
+    "Põe a cebola, o alho e os chipotles no fundo da slow cooker e a carne por cima.",
+    "Junta o sumo de laranja, o sumo de lima e o caldo. Mete as metades de laranja entre a carne.",
+    "Cozinha em LOW 8–10 h ou em HIGH 4–5 h, até a carne se desfazer.",
+    "Tira a carne, desfia com dois garfos e deita fora os bocados grandes de gordura. Guarda ~120 ml do líquido.",
+    "Espalha a carne num tabuleiro com rebordo e rega com o líquido guardado.",
+    "Leva ao grill no máximo 5–7 min, sempre a vigiar, até as pontas ficarem estaladiças.",
+    "Serve quente em tortilhas."
+  ],
+  "tip": "A pá com osso dá mais sabor. Aguenta 4 dias no frigorífico ou 3 meses no congelador; aquece com um pouco do líquido.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

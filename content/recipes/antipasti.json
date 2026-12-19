@@ -1,0 +1,46 @@
+{
+  "id": "antipasti",
+  "title": "Salada antipasti com pão torrado",
+  "image": "antipasti.jpg",
+  "tags": [
+    "Mediterrânica",
+    "Vegetariana",
+    "Saladas"
+  ],
+  "sources": [
+    {
+      "name": "@ferah_kitchen",
+      "url": "https://www.instagram.com/reel/DdMO_NFB8E4/"
+    }
+  ],
+  "info": [
+    "~10 min"
+  ],
+  "intro": "Salada picada de tomate cherry, azeitonas, tomate seco e parmesão, para comer à colherada sobre pão torrado. Traduzida do turco.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "~50 ml de azeite (meio copo de chá turco; pode ser mais)",
+        "3 c. sopa de melaço de romã ou vinagre balsâmico",
+        "1 taça de tomate cherry cortado em quartos",
+        "1 taça de azeitonas verdes às rodelas",
+        "1 cebola roxa pequena muito picada",
+        "4–5 tomates secos escaldados e picados",
+        "1 dente de alho",
+        "1 punhado de salsa e endro frescos",
+        "1 taça pequena de parmesão ralado (ou queijo tulum)",
+        "Sal e pimenta preta",
+        "Pão torrado, para servir"
+      ]
+    }
+  ],
+  "steps": [
+    "Mistura tudo numa taça.",
+    "Come com pão torrado, molhando bem no suco."
+  ],
+  "tip": "Dica da autora: se deixares repousar meia hora, solta um pouco de suco e fica ainda melhor.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

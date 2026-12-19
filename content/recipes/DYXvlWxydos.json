@@ -1,0 +1,120 @@
+{
+  "id": "DYXvlWxydos",
+  "title": "Shawarma de frango estaladiço",
+  "image": "DYXvlWxydos.jpg",
+  "tags": [
+    "Médio Oriente",
+    "Frango"
+  ],
+  "sources": [
+    {
+      "name": "@iramsfoodstory",
+      "url": "https://www.instagram.com/reel/DYXvlWxydos/"
+    }
+  ],
+  "info": [
+    "6 wraps",
+    "~40 min + 2 h de marinada"
+  ],
+  "intro": "Coxas de frango bem temperadas, com molho de alho toum, batatas fritas e cebola com sumagre, enroladas em pão pita e tostadas na frigideira com um glacê de melaço de romã.",
+  "ingredients": [
+    {
+      "group": "Frango",
+      "items": [
+        "~900 g de coxas de frango sem osso aos pedaços",
+        "Sal",
+        "1 c. chá de pimenta preta",
+        "½ c. chá de malagueta em pó",
+        "1 c. sopa de paprika fumada",
+        "1 c. sopa de alho em pó",
+        "1 c. chá de cominhos",
+        "½ c. chá de coentros em pó",
+        "½ c. chá de curcuma",
+        "1 c. chá de cebola em pó",
+        "1 c. sopa de sumo de limão",
+        "2 c. sopa de molho de alho toum",
+        "1 c. chá de pasta de pimento vermelho",
+        "1 c. sopa de polpa de tomate",
+        "2 c. sopa de óleo + mais para cozinhar"
+      ]
+    },
+    {
+      "group": "Glacê",
+      "items": [
+        "120 ml de óleo",
+        "1 c. sopa de pasta de pimento ou polpa de tomate",
+        "1 c. sopa de sumagre",
+        "Pitada de sal",
+        "2 c. sopa de melaço de romã"
+      ]
+    },
+    {
+      "group": "Cebola com sumagre",
+      "items": [
+        "1 cebola roxa às fatias finas",
+        "Um pouco de sumo de limão",
+        "1 c. chá de sumagre",
+        "1 c. sopa de salsa picada",
+        "Sal",
+        "1 c. sopa de óleo"
+      ]
+    },
+    {
+      "group": "Para montar",
+      "items": [
+        "6 pães pita finos",
+        "~150 g de tomate sem sementes em cubos",
+        "Batatas fritas",
+        "~225 g de molho toum"
+      ]
+    }
+  ],
+  "steps": [
+    "Mistura o frango com todos os temperos, o limão, o toum, as pastas e o óleo. Tapa e marina pelo menos 2 h (ou de um dia para o outro).",
+    "Mistura os ingredientes do glacê e reserva.",
+    "Mistura os ingredientes da cebola e reserva.",
+    "Aquece óleo numa frigideira em lume médio-alto e cozinha o frango por lotes 8–10 min, até estar feito e um pouco tostado.",
+    "Monta: barra a pita com toum e junta o frango, as batatas, a cebola e o tomate. Enrola bem apertado.",
+    "Tosta o wrap na frigideira 1–2 min de cada lado, pincela com o glacê e deixa ficar dourado e estaladiço.",
+    "Serve com mais toum e batatas."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: shawarma estaladiço (atalho)",
+      "sources": [
+        {
+          "name": "@biteswithesther",
+          "url": "https://www.instagram.com/reel/Dcq7taBA7Y1/"
+        }
+      ],
+      "info": [
+        "Sem quantidades"
+      ],
+      "intro": "A mesma ideia, mas com coxas de frango já temperadas compradas feitas e batatas na air fryer. Junta pepinos de conserva e cebola roxa em pickle.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "Coxas de frango temperadas para shawarma",
+            "Pão pita",
+            "Toum (molho de alho)",
+            "Pepinos de conserva pequenos",
+            "Cebola roxa em pickle",
+            "Batatas fritas",
+            "Pasta de pimento turca",
+            "Melaço de romã",
+            "Óleo de abacate",
+            "Sumagre"
+          ]
+        }
+      ],
+      "steps": [
+        "Cozinha o frango e as batatas (na air fryer).",
+        "Faz o glacê com o óleo, a pasta de pimento, o melaço e o sumagre.",
+        "Monta a pita com toum, frango, batatas, pepinos e cebola. Enrola, tosta e pincela com o glacê."
+      ]
+    }
+  ],
+  "logs": []
+}

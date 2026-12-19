@@ -1,0 +1,72 @@
+{
+  "id": "frango-erva-principe",
+  "title": "Frango salteado com erva-príncipe e malagueta (gà xào sả ớt)",
+  "image": "frango-erva-principe.jpg",
+  "tags": [
+    "Vietnamita",
+    "Asiática",
+    "Frango",
+    "Arroz"
+  ],
+  "estimated": "Passos inferidos",
+  "sources": [
+    {
+      "name": "@olirobcooks",
+      "url": "https://www.instagram.com/reel/Df_5XfTt6H1/"
+    }
+  ],
+  "info": [
+    "2 pessoas",
+    "~30 min",
+    "Wok"
+  ],
+  "warning": "A descrição só tem os ingredientes. Os passos são meus, pela forma como a lista está organizada (marinada, salteado, molho) e pelo que se vê no vídeo.",
+  "intro": "Frango salteado no wok com muita erva-príncipe, alho, cebola e malagueta, acabado num molho de molho de peixe e açúcar. Serve-se com arroz jasmim.",
+  "ingredients": [
+    {
+      "group": "Frango",
+      "items": [
+        "400 g de coxas de frango sem osso, aos pedaços",
+        "1 c. sopa de molho de peixe",
+        "½ c. chá de curcuma",
+        "½ c. chá de pimenta preta"
+      ]
+    },
+    {
+      "group": "Salteado",
+      "items": [
+        "3 talos de erva-príncipe, muito picados",
+        "3 dentes de alho picados",
+        "1 cebola branca às gomos",
+        "2 malaguetas olho-de-pássaro vermelhas às rodelas"
+      ]
+    },
+    {
+      "group": "Molho",
+      "items": [
+        "1 c. sopa de açúcar mascavado",
+        "1 c. sopa de molho de peixe",
+        "2 c. sopa de água"
+      ]
+    },
+    {
+      "group": "Para servir",
+      "items": [
+        "2 cebolinhos às rodelas",
+        "1 mão pequena de coentros",
+        "150 g de arroz jasmim"
+      ]
+    }
+  ],
+  "steps": [
+    "Põe o arroz a cozer.",
+    "Tempera o frango com o molho de peixe, a curcuma e a pimenta e deixa uns minutos.",
+    "Num wok bem quente com um fio de óleo, salteia o frango até alourar. Tira e reserva.",
+    "No mesmo wok, salteia a erva-príncipe, o alho e a malagueta 1 min, até cheirar bem. Junta a cebola e salteia 2–3 min.",
+    "Volta a pôr o frango, junta o açúcar, o molho de peixe e a água e deixa reduzir até o frango ficar lacado.",
+    "Acaba com o cebolinho e os coentros e serve com o arroz."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

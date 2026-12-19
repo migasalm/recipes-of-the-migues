@@ -1,0 +1,148 @@
+{
+  "id": "frango-salsa-verde",
+  "title": "Frango com molho verde (e arroz de coco)",
+  "image": "frango-salsa-verde.jpg",
+  "tags": [
+    "Latina",
+    "Frango",
+    "Forno",
+    "Arroz"
+  ],
+  "sources": [
+    {
+      "name": "@soy.cocinera",
+      "url": "https://www.instagram.com/reel/DeXx5TZhhNq/"
+    }
+  ],
+  "info": [
+    "~5 pessoas",
+    "1 h de marinada + ~35 min",
+    "Forno 190 °C"
+  ],
+  "warning": "O passo a passo do arroz de coco não vem na descrição (a autora manda por mensagem). Os ingredientes estão lá; o modo de fazer é o meu.",
+  "intro": "Coxas de frango marinadas em soja, lima, açúcar e especiarias, douradas e acabadas no forno, com um molho verde cremoso de coentros. Traduzida do espanhol.",
+  "ingredients": [
+    {
+      "group": "Marinada",
+      "items": [
+        "10 coxas de frango desossadas (com pele)",
+        "60 ml de azeite",
+        "60 ml de sumo de lima",
+        "60 ml de molho de soja",
+        "50 g de açúcar mascavado (¼ chávena)",
+        "1 c. sopa de paprika fumada",
+        "1 c. sopa de cominhos",
+        "1 c. sopa de orégãos secos",
+        "1 c. sopa de pasta de ají amarillo (malagueta amarela peruana)",
+        "5 dentes de alho ralados",
+        "Pimenta a gosto"
+      ]
+    },
+    {
+      "group": "Molho verde",
+      "items": [
+        "1 molho grande de coentros frescos",
+        "7 pés de cebolinho (só a parte verde)",
+        "1 pimento verde sem sementes",
+        "3 dentes de alho",
+        "240 ml de natas ácidas ou iogurte",
+        "60 ml de sumo de lima",
+        "120 ml de azeite",
+        "Sal e pimenta a gosto"
+      ]
+    },
+    {
+      "group": "Arroz de coco",
+      "items": [
+        "2 chávenas de arroz basmati (lavado e demolhado 1 h em água à temperatura ambiente)",
+        "3 chávenas de leite de coco",
+        "1 chávena de água",
+        "Sal a gosto"
+      ]
+    }
+  ],
+  "steps": [
+    "Marinar: mistura os ingredientes da marinada, junta as coxas e massaja para cobrir bem. Deixa no frigorífico pelo menos 1 h.",
+    "Dourar e assar: aquece um pouco de óleo numa frigideira e doura o frango, primeiro do lado da pele e depois do outro. Passa para um tabuleiro e leva ao forno a ~190 °C durante ~20 min, até estar cozinhado (depende do tamanho e do forno).",
+    "Molho verde: tritura tudo na liquidificadora até ficar cremoso. Reserva.",
+    "Arroz de coco (passo meu): escorre o arroz, junta-o ao leite de coco, à água e ao sal, leva a ferver, tapa e deixa em lume mínimo ~15 min, até absorver. Desliga e deixa repousar tapado 5 min.",
+    "Serve o frango com o molho verde e o arroz."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: frango peruano com ají verde e arroz de coco",
+      "sources": [
+        {
+          "name": "@andrealittleton725",
+          "url": "https://www.instagram.com/reel/DcEOTZWRzX3/"
+        },
+        {
+          "name": "@foodie_mette (original)",
+          "url": "https://www.instagram.com/reel/DYmyAAaMDBj/"
+        }
+      ],
+      "info": [
+        "3 pessoas",
+        "~45 min"
+      ],
+      "intro": "Outra versão do mesmo prato, com o molho verde feito com jalapeños e natas ácidas e o arroz de coco com quantidades e passos.",
+      "ingredients": [
+        {
+          "group": "Frango e marinada",
+          "items": [
+            "~680 g de coxas de frango sem osso",
+            "4 dentes de alho picados",
+            "2 c. sopa de molho de soja",
+            "2 c. sopa de sumo de lima (1 lima)",
+            "Azeite",
+            "Flocos de malagueta a gosto",
+            "2 c. chá de açúcar mascavado",
+            "1 c. chá de cominhos",
+            "1 c. sopa de paprika fumada",
+            "1 c. chá de orégãos secos",
+            "Sal e pimenta",
+            "1–2 c. sopa de pasta de ají amarillo (opcional)"
+          ]
+        },
+        {
+          "group": "Ají verde",
+          "items": [
+            "1 chávena bem cheia de coentros",
+            "2–3 jalapeños sem sementes nem veios",
+            "2–3 dentes de alho",
+            "150 g de natas ácidas",
+            "2 cebolinhos (só a parte verde)",
+            "1 c. sopa de sumo de lima",
+            "2 c. sopa de azeite",
+            "Sal e pimenta"
+          ]
+        },
+        {
+          "group": "Arroz de coco",
+          "items": [
+            "250 g de arroz basmati lavado e demolhado 1 h",
+            "400 ml de leite de coco",
+            "1 c. chá de sal"
+          ]
+        },
+        {
+          "group": "Para servir",
+          "items": [
+            "2–4 maçarocas de milho grelhadas ou cozidas",
+            "Coentros",
+            "Gomos de lima"
+          ]
+        }
+      ],
+      "steps": [
+        "Mistura tudo da marinada com o frango e deixa pelo menos 20 min.",
+        "Arroz: junta o arroz escorrido, o leite de coco e o sal, leva a ferver devagar, tapa e coze em lume brando 12–15 min. Deixa abafar 10 min e solta com um garfo.",
+        "Ají verde: tritura tudo até ficar liso e verde vivo.",
+        "Cozinha o frango 5–7 min de cada lado até dourar. Deixa repousar.",
+        "Serve sobre o arroz com o ají verde, o milho, a lima e os coentros."
+      ]
+    }
+  ],
+  "logs": []
+}

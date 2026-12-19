@@ -1,0 +1,59 @@
+{
+  "id": "lumpia",
+  "title": "Lumpia shanghai (rolinhos filipinos de porco)",
+  "image": "lumpia.jpg",
+  "tags": [
+    "Filipina",
+    "Asiática",
+    "Porco",
+    "Frito"
+  ],
+  "estimated": "Passos de fritar inferidos",
+  "sources": [
+    {
+      "name": "@pinoycookingrecipes",
+      "url": "https://www.instagram.com/reel/DFykevOyJ49/"
+    }
+  ],
+  "info": [
+    "~30–40 rolinhos"
+  ],
+  "warning": "Os ingredientes vêm da descrição. Os passos de fritar são meus, porque a autora só mostra o enrolar.",
+  "intro": "Rolinhos finos e estaladiços de porco picado. O truque do vídeo é pôr o recheio num saco de pasteleiro e espremer uma linha em cada folha, o que torna o enrolar muito rápido.",
+  "ingredients": [
+    {
+      "group": "Recheio",
+      "items": [
+        "~500–750 g de carne de porco picada (a fonte diz “¾ kg / 1 lb”)",
+        "2 c. chá de pimenta preta moída",
+        "2 c. chá de sal",
+        "2 ovos pequenos",
+        "6–8 dentes de alho picados",
+        "2 cenouras picadas fininho",
+        "1 cebola pequena picada",
+        "Coentros picados",
+        "1 jicama pequena picada (singkamas; alternativa: castanhas de água ou nabo)",
+        "2 c. sopa de farinha de trigo"
+      ]
+    },
+    {
+      "group": "Para enrolar e fritar",
+      "items": [
+        "Folhas de lumpia ou de spring roll",
+        "Água (ou ovo batido) para colar",
+        "Óleo para fritar",
+        "Molho agridoce de malagueta, para servir"
+      ]
+    }
+  ],
+  "steps": [
+    "Mistura bem todos os ingredientes do recheio.",
+    "Põe o recheio num saco de pasteleiro (ou num saco de congelação com a ponta cortada).",
+    "Espreme uma linha fina de recheio junto à borda de cada folha, enrola bem apertado e cola a ponta com água.",
+    "Frita em óleo a ~170–175 °C durante 5–6 min, até ficarem dourados e o porco cozinhado por dentro. Escorre em papel de cozinha.",
+    "Serve com molho agridoce de malagueta."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ropa-vieja",
+  "title": "Ropa vieja (vaca desfiada à cubana)",
+  "image": "ropa-vieja.jpg",
+  "tags": [
+    "Cubana",
+    "Latina",
+    "Vaca"
+  ],
+  "sources": [
+    {
+      "name": "@restorativefoodie",
+      "url": "https://www.instagram.com/reel/Df8mjoHxjpR/"
+    }
+  ],
+  "info": [
+    "4–6 pessoas",
+    "~3½ h",
+    "Tacho de ferro"
+  ],
+  "intro": "Vazia estufada lentamente num molho de tomate com pimentos, cebola, alho e especiarias quentes, desfiada em tiras compridas. Serve-se com arroz branco, feijão preto e banana-pão frita.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "~900 g de vazia (flank steak)",
+        "1 cebola amarela grande às meias-luas finas",
+        "1 pimento verde grande às tiras",
+        "1 pimento vermelho grande às tiras",
+        "1 pimento amarelo grande às tiras",
+        "4 dentes de alho picados",
+        "2 c. chá de orégãos secos",
+        "2 c. chá de cominhos",
+        "2 c. chá de paprika doce",
+        "1 c. chá de paprika fumada",
+        "⅛ c. chá de pimenta-da-jamaica",
+        "⅛ c. chá de cravinho em pó",
+        "2 c. chá de sal grosso",
+        "½ c. chá de pimenta preta",
+        "120 ml de vinho branco seco",
+        "480 ml de caldo de ossos de galinha",
+        "1 lata de tomate triturado (~450 g)",
+        "1 lata pequena de polpa de tomate concentrada (~170 g)",
+        "2 folhas de louro",
+        "Óleo"
+      ]
+    },
+    {
+      "group": "Para servir",
+      "items": [
+        "Arroz branco",
+        "Feijão preto",
+        "Banana-pão frita"
+      ]
+    }
+  ],
+  "steps": [
+    "Selar: tempera a carne e sela-a num tacho de ferro bem quente com um pouco de óleo, até alourar dos dois lados. Tira e reserva.",
+    "Refogar: no mesmo tacho, salteia a cebola e os pimentos até amolecerem. Junta o alho, os orégãos, os cominhos, as paprikas, a pimenta-da-jamaica, o cravinho, o sal e a pimenta. Mexe até cheirar bem.",
+    "Molho: deita o vinho e raspa o fundo. Junta o caldo, o tomate triturado, a polpa e o louro, e mistura.",
+    "Estufar: volta a pôr a carne, tapa e deixa em lume brando ~3 h, até se desfazer.",
+    "Desfiar: tira a carne, desfia em tiras compridas e volta a pô-la no molho. Deixa apurar mais um pouco para absorver o sabor."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

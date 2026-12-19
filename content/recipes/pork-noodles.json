@@ -1,0 +1,58 @@
+{
+  "id": "pork-noodles",
+  "title": "Aletria de arroz com porco estaladiço (estilo vietnamita)",
+  "image": "pork-noodles.jpg",
+  "tags": [
+    "Vietnamita",
+    "Asiática",
+    "Porco",
+    "Massa",
+    "Saladas"
+  ],
+  "sources": [
+    {
+      "name": "Chef Fatty",
+      "url": "https://www.cheffatty.com/recipes/viet-style-crispy-pork-noodles"
+    }
+  ],
+  "info": [
+    "2 pessoas",
+    "~15 min"
+  ],
+  "intro": "Salada fria de aletria de arroz com porco picado tostado até ficar estaladiço, legumes crus, ervas e molho de peixe com lima.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "225 g de aletria de arroz seca",
+        "225 g de carne de porco picada",
+        "~75 g de alface ripada (1½ chávena)",
+        "~130 g de pepino às fatias finas (1 chávena)",
+        "~110 g de cenoura em juliana (1 chávena)",
+        "½ chávena de hortelã picada",
+        "½ chávena de coentros picados"
+      ]
+    },
+    {
+      "group": "Molho",
+      "items": [
+        "2½ c. sopa de molho de peixe",
+        "2 c. sopa de sumo de lima",
+        "1½ c. sopa de açúcar",
+        "2 dentes de alho muito picados",
+        "Malagueta tailandesa a gosto"
+      ]
+    }
+  ],
+  "steps": [
+    "Coze a aletria como indica o pacote, até ficar macia. Escorre e passa brevemente por água fria.",
+    "Aquece uma frigideira em lume médio-alto. Espalha o porco numa camada e deixa tostar sem mexer 1–2 min.",
+    "Desfaz a carne e continua a cozinhar até ficar bem dourada e estaladiça em alguns sítios.",
+    "Numa taça grande, junta a aletria, o porco, a alface, o pepino, a cenoura, a hortelã e os coentros.",
+    "Junta os ingredientes do molho, mistura bem e deixa repousar 3–5 min antes de comer."
+  ],
+  "tip": "Escorre bem a aletria, senão dilui o molho, mas não tanto que fique empapada. O molho deve ficar ácido, salgado e levemente doce: prova e ajusta.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

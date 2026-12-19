@@ -1,0 +1,108 @@
+{
+  "id": "DbEtF9sx-yw",
+  "title": "Tacos de carne asada",
+  "image": "DbEtF9sx-yw.jpg",
+  "tags": [
+    "Mexicana",
+    "Vaca",
+    "Grelhado"
+  ],
+  "sources": [
+    {
+      "name": "@wtfinrecipe",
+      "url": "https://www.instagram.com/reel/DbEtF9sx-yw/"
+    }
+  ],
+  "info": [
+    "4–6 pessoas",
+    "~30 min + 4 h a 1 noite de marinada"
+  ],
+  "intro": "Fraldinha marinada em laranja, lima, alho, soja, cebola, coentros e jalapeño, grelhada, cortada em cubinhos e servida em tortilhas de milho.",
+  "ingredients": [
+    {
+      "group": "Carne asada",
+      "items": [
+        "~900 g de fraldinha (skirt steak)",
+        "Sumo de 1 laranja",
+        "Sumo de 2 limas",
+        "3 dentes de alho muito picados",
+        "2 c. sopa de molho de soja com pouco sal",
+        "2 c. sopa de óleo",
+        "½ cebola branca às tiras finas",
+        "⅓ chávena de coentros picados",
+        "½ jalapeño às rodelas finas",
+        "1 c. chá de sal",
+        "¼ c. chá de pimenta preta",
+        "2 c. chá de tempero de fajitas (ou ¾ c. chá de chili em pó, ½ de cominhos, ½ de alho em pó e ¼ de orégãos)"
+      ]
+    },
+    {
+      "group": "Para os tacos",
+      "items": [
+        "Tortilhas de milho",
+        "Gomos de lima",
+        "Cebola branca picada",
+        "Coentros",
+        "Jalapeños grelhados",
+        "Salsa a gosto"
+      ]
+    }
+  ],
+  "steps": [
+    "Tempera a carne dos dois lados com o sal, a pimenta e o tempero.",
+    "Põe num saco ou taça.",
+    "Bate o sumo de laranja, a lima, o alho, a soja e o óleo e deita sobre a carne. Junta a cebola, os coentros e o jalapeño e envolve.",
+    "Deixa no frigorífico de um dia para o outro (mínimo 4 h).",
+    "Grelha em lume médio-alto 5–8 min de cada lado, conforme a espessura. Tapa com alumínio e deixa repousar 7–10 min.",
+    "Enquanto descansa, aquece as tortilhas na grelha.",
+    "Corta a carne em tiras finas contra o fio e depois em cubinhos.",
+    "Serve nas tortilhas com cebola, coentros, lima, jalapeños grelhados e salsa."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: carne asada com cerveja (marinada para grelhar)",
+      "sources": [
+        {
+          "name": "@hrnaeatz",
+          "url": "https://www.instagram.com/reel/DZyWXdTtPuk/"
+        }
+      ],
+      "info": [
+        "~10 pessoas",
+        "6 h a 1 noite de marinada"
+      ],
+      "intro": "Marinada para muita carne (ranchera e costela), com cerveja mexicana a cobrir e dicas de grelha.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "~1,4 kg de ranchera ou diezmillo (fraldinha ou acém fino)",
+            "~900 g de costela de vaca às tiras",
+            "Sumo de 2 laranjas",
+            "Sumo de 2 limas",
+            "½ molho de coentros picados",
+            "1 cebola branca pequena picada",
+            "5–6 dentes de alho ralados",
+            "60 ml de molho de soja",
+            "60 ml de óleo neutro",
+            "2 c. chá de orégãos",
+            "1–2 c. chá de chili em pó",
+            "½ c. sopa de paprika",
+            "2 c. chá de cominhos",
+            "2 c. sopa de sal",
+            "1 c. chá de pimenta",
+            "240–360 ml de cerveja mexicana (só até cobrir a carne)"
+          ]
+        }
+      ],
+      "steps": [
+        "Mistura tudo e deixa marinar pelo menos 6 h (o ideal é de um dia para o outro).",
+        "Limpa a grelha com escova, depois com meia cebola e no fim com papel. Pré-aquece 20–30 min.",
+        "Grelha em lume forte 2–3 min de cada lado (coze muito depressa) e abre a tampa o menos possível.",
+        "Deixa repousar pelo menos 10 min antes de cortar."
+      ]
+    }
+  ],
+  "logs": []
+}

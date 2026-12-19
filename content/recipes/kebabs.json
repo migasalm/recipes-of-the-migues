@@ -1,0 +1,118 @@
+{
+  "id": "kebabs",
+  "title": "Kebabs no tabuleiro com molho de iogurte e salada de sumagre",
+  "image": "sheet-pan-kebabs.jpg",
+  "tags": [
+    "Médio Oriente",
+    "Vaca",
+    "Forno"
+  ],
+  "sources": [
+    {
+      "name": "@foodbybrandon_",
+      "url": "https://www.instagram.com/reel/DhGnNcySYFy/"
+    }
+  ],
+  "info": [
+    "3–4 pessoas",
+    "~35 min",
+    "Forno 210 °C"
+  ],
+  "intro": "Kofta de vaca no forno, suculenta, servida com pão pita ou arroz. Boa para um jantar rápido durante a semana.",
+  "ingredients": [
+    {
+      "group": "Kofta (kebabs)",
+      "items": [
+        "600–700 g de carne de vaca picada (magra)",
+        "1 cebola",
+        "½ pimento vermelho (ou 1 pequeno)",
+        "3–4 dentes de alho",
+        "1 mão-cheia de salsa fresca",
+        "1 c. chá de cominhos",
+        "1 c. chá de coentros em pó",
+        "1 c. chá de paprika",
+        "1 c. chá de curcuma",
+        "½ c. chá de canela",
+        "½ c. chá de pimenta-da-jamaica (ou mistura de especiarias)",
+        "Sal e pimenta",
+        "Azeite (para o tabuleiro)"
+      ]
+    },
+    {
+      "group": "Salada de cebola com sumagre",
+      "items": [
+        "1 cebola roxa às rodelas finas",
+        "2–3 tomates em cubos (sem sementes)",
+        "½ pepino em cubos (sem sementes)",
+        "1 mão-cheia de salsa picada",
+        "1 c. chá de sumagre (sumac)",
+        "Sumo de ½ limão",
+        "½ c. sopa de azeite",
+        "Sal e pimenta q.b."
+      ]
+    },
+    {
+      "group": "Molho de iogurte e alho",
+      "items": [
+        "2–3 c. sopa de iogurte grego magro",
+        "1–2 dentes de alho picados",
+        "Sumo de ¼ de limão",
+        "Hortelã e salsa frescas picadas",
+        "1 c. chá de endro (seco ou fresco)",
+        "Sal e pimenta q.b."
+      ]
+    }
+  ],
+  "steps": [
+    "Pré-aquece o forno a 210 °C.",
+    "Põe a cebola, o pimento, o alho e a salsa na picadora e dá uns pulsos rápidos (ou rala).",
+    "Escorre o líquido com papel de cozinha e junta numa taça com a carne e as especiarias. Tempera com sal e pimenta e mistura bem.",
+    "Unta um tabuleiro com um fio de azeite e espalha a carne numa camada lisa e uniforme.",
+    "Faz cortes na horizontal e na vertical para dar a forma clássica de kebab.",
+    "Leva ao forno 15–20 min a 210 °C.",
+    "Nos últimos 5 min, liga o grill no máximo até ficar dourado e estaladiço por cima.",
+    "Enquanto assa, mistura os ingredientes da salada e, à parte, os do molho.",
+    "Serve com pão pita ou arroz."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: kebab de vaca no tabuleiro (Andy)",
+      "sources": [
+        {
+          "name": "@andyseastcoastkitchen_",
+          "url": "https://www.instagram.com/reel/DeWvD5yJu9C/"
+        }
+      ],
+      "info": [
+        "~6 pessoas",
+        "~30 min"
+      ],
+      "warning": "A descrição só tem os ingredientes; o resto está no site do autor. A forma de fazer é igual à da receita de cima.",
+      "intro": "Mais carne e mais especiarias (com canela), sem legumes na mistura além da cebola e salsa. Faz-se igual: espalhar no tabuleiro, marcar e assar.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "900 g de carne de vaca picada magra",
+            "3 dentes de alho picados",
+            "½ cebola roxa pequena picada",
+            "1 chávena de salsa picada",
+            "1 c. sopa de cominhos",
+            "1 c. sopa de coentros em pó",
+            "1 c. sopa de paprika fumada",
+            "1 c. chá de canela",
+            "1 c. chá de alho em pó",
+            "2 c. chá de sal",
+            "Pimenta a gosto"
+          ]
+        }
+      ],
+      "steps": [
+        "Mistura tudo muito bem.",
+        "Espalha num tabuleiro untado numa camada uniforme, marca as tiras e assa a ~210 °C durante 15–20 min, acabando uns minutos no grill."
+      ]
+    }
+  ],
+  "logs": []
+}

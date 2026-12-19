@@ -1,0 +1,136 @@
+{
+  "id": "DZ7ytKrCIkx",
+  "title": "Bifanas à moda do Porto",
+  "image": "DZ7ytKrCIkx.jpg",
+  "tags": [
+    "Portuguesa",
+    "Porco"
+  ],
+  "estimated": "Passos inferidos",
+  "sources": [
+    {
+      "name": "@terapianofogo",
+      "url": "https://www.instagram.com/reel/DZ7ytKrCIkx/"
+    }
+  ],
+  "info": [
+    "4 pessoas",
+    "~1 h"
+  ],
+  "warning": "A descrição só tem os ingredientes (a autora manda o resto por mensagem). Os passos são meus, à maneira clássica das bifanas no molho.",
+  "intro": "Febras finas de porco cozinhadas lentamente num molho de cebola, cerveja, vinho branco e tomate, para meter no pão com o molho todo.",
+  "ingredients": [
+    {
+      "group": "Ingredientes",
+      "items": [
+        "700 g de febras finas de porco",
+        "2 cebolas grandes em meias-luas",
+        "4 dentes de alho picados",
+        "2 folhas de louro",
+        "2 c. sopa de banha",
+        "1 c. chá de pimentão doce (colorau)",
+        "3 c. sopa de polpa de tomate (ou 2 tomates pelados picados)",
+        "1 c. sopa de mostarda",
+        "1 c. sopa de molho inglês",
+        "2 c. chá de cominhos moídos",
+        "150 ml de vinho branco",
+        "300 ml de cerveja",
+        "Sal e pimenta preta moída na hora",
+        "Pão (papo-secos ou bijou), para servir"
+      ]
+    }
+  ],
+  "steps": [
+    "Tempera as febras com sal, pimenta, alho, colorau e cominhos e deixa marinar pelo menos 30 min (ideal: umas horas) com o vinho branco.",
+    "Numa frigideira larga, derrete a banha e sela as febras dos dois lados, por lotes. Reserva.",
+    "Na mesma gordura, aloura a cebola com o louro em lume médio, ~10 min.",
+    "Junta a polpa de tomate, a mostarda e o molho inglês e mexe 1–2 min.",
+    "Rega com a marinada que sobrou e a cerveja, deixa ferver e volta a pôr as febras no molho.",
+    "Coze em lume brando 20–30 min, até as febras estarem tenras e o molho espesso. Acerta o sal.",
+    "Serve no pão, bem molhadas no molho."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: bifanas com vinho do Porto e molho triturado",
+      "sources": [
+        {
+          "name": "@_mariainesmelo",
+          "url": "https://www.instagram.com/reel/DfXsCfntmpa/"
+        }
+      ],
+      "info": [
+        "Sem quantidades (ela fez 4 kg)"
+      ],
+      "intro": "Versão com vinho do Porto além do branco e da cerveja, e o molho triturado até ficar cremoso antes de juntar as bifanas. Tem os passos que faltam à receita de cima.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "Bifanas de porco",
+            "Azeite",
+            "Cebola",
+            "Pasta de alho",
+            "Folhas de louro",
+            "Pasta de pimentão",
+            "Polpa de tomate",
+            "Mostarda",
+            "Molho inglês",
+            "Vinho branco",
+            "Vinho do Porto",
+            "Cerveja",
+            "Sal",
+            "Paprika fumada",
+            "Picante (opcional)"
+          ]
+        }
+      ],
+      "steps": [
+        "Refoga a cebola em azeite até ficar macia.",
+        "Junta a pasta de alho, o louro e a pasta de pimentão e deixa apurar.",
+        "Junta a polpa de tomate, a mostarda e o molho inglês.",
+        "Junta o vinho branco, o vinho do Porto e a cerveja e deixa reduzir para evaporar o álcool. Tira o louro e tritura o molho até ficar cremoso.",
+        "Junta as bifanas e envolve bem no molho.",
+        "Acerta com sal, paprika fumada e picante, se quiseres.",
+        "Coze em lume brando até as bifanas ficarem tenras e o molho bem apurado. Serve no pão."
+      ]
+    },
+    {
+      "title": "Variante: bifanas com mais mostarda (terapianofogo, outra versão)",
+      "sources": [
+        {
+          "name": "@terapianofogo",
+          "url": "https://www.instagram.com/reel/DbybPX_CTz6/"
+        }
+      ],
+      "info": [
+        "Sem passos"
+      ],
+      "intro": "Outra lista do mesmo autor, mais simples: sem cebola nem tomate, com mais mostarda e banha. Usa os passos da variante com vinho do Porto.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "500 g de bifanas finas",
+            "4 dentes de alho",
+            "3 folhas de louro",
+            "200 ml de vinho branco",
+            "100 ml de cerveja",
+            "3 c. sopa de mostarda",
+            "~200 g de banha",
+            "1 c. chá de colorau",
+            "1 c. chá de pimenta preta",
+            "Sal a gosto",
+            "Piri-piri ou malagueta (opcional)"
+          ]
+        }
+      ],
+      "steps": [
+        "Marina as bifanas com o alho, o louro, o vinho, o colorau, a pimenta e o sal.",
+        "Derrete a banha, sela as bifanas e junta a marinada, a cerveja e a mostarda.",
+        "Coze em lume brando até ficarem tenras e o molho apurado."
+      ]
+    }
+  ],
+  "logs": []
+}

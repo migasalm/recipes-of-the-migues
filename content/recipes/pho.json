@@ -1,0 +1,101 @@
+{
+  "id": "pho",
+  "title": "Phở bò (sopa vietnamita de vaca)",
+  "image": "pho.jpg",
+  "tags": [
+    "Vietnamita",
+    "Asiática",
+    "Vaca",
+    "Sopas",
+    "Massa"
+  ],
+  "sources": [
+    {
+      "name": "@tringaandnita",
+      "url": "https://www.instagram.com/reel/Dggrf33IGF9/"
+    }
+  ],
+  "info": [
+    "4–6 h de caldo"
+  ],
+  "intro": "Caldo de ossos de vaca com cebola e gengibre tostados e especiarias, servido sobre massa de arroz com carne e ervas frescas.",
+  "ingredients": [
+    {
+      "group": "Caldo",
+      "items": [
+        "1–1,4 kg de ossos de vaca",
+        "~450 g de costela de vaca (short ribs)",
+        "1 cebola grande cortada ao meio",
+        "1 pedaço grande de gengibre",
+        "3 anises-estrelados",
+        "2 paus de canela",
+        "4 cravinhos",
+        "1 c. chá de sementes de coentros",
+        "1 c. sopa de molho de peixe",
+        "1 c. sopa de açúcar",
+        "Sal q.b.",
+        "2,8–3,3 L de água"
+      ]
+    },
+    {
+      "group": "Para servir",
+      "items": [
+        "Massa de arroz para phở",
+        "Manjericão tailandês, rebentos de feijão, coentros e cebolinho",
+        "Gomos de lima",
+        "Jalapeño ou malagueta tailandesa",
+        "Molho hoisin e sriracha (opcional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Escalda os ossos e a costela em água a ferver 10 min. Escorre e passa por água.",
+    "Tosta a cebola e o gengibre até ficarem com partes queimadas.",
+    "Torra o anis, a canela, os cravinhos e as sementes de coentros até cheirarem bem.",
+    "Junta tudo num tacho grande com a água.",
+    "Coze em lume brando 4–6 h, tirando a espuma de vez em quando, até o caldo ficar rico e a carne tenra.",
+    "Tira a carne, corta-a ou desfia-a e reserva.",
+    "Tempera o caldo com o molho de peixe, o açúcar e o sal.",
+    "Coze a massa como indica o pacote e divide pelas taças.",
+    "Põe a carne por cima e cobre com o caldo a ferver. Acaba com as ervas, os rebentos, a lima e a malagueta."
+  ],
+  "tip": "Nos passos ela também fala em chambão (beef shank), que não está na lista de ingredientes. Podes juntar um pedaço para teres mais carne para servir.",
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: phở de costela de vaca (da mãe da Madeline)",
+      "sources": [
+        {
+          "name": "@madelinemehria",
+          "url": "https://www.instagram.com/reel/Da8Y3U4h7Iy/"
+        }
+      ],
+      "info": [
+        "~5 h"
+      ],
+      "intro": "Phở com costela de vaca em vez de rabo e peito, com daikon no caldo e concentrado de phở para temperar.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "Ossos e costela de vaca",
+            "Cebola amarela e gengibre tostados",
+            "Rabanete daikon",
+            "Sal e açúcar de rocha (ou de palma)",
+            "Especiarias tostadas: canela, anis-estrelado, sementes de coentros, funcho e cravinho",
+            "Concentrado ou base de phở, molho de peixe e sal/MSG",
+            "Massa de arroz, cebola, cebolinho, coentros, rebentos escaldados, lima, hoisin e sriracha"
+          ]
+        }
+      ],
+      "steps": [
+        "Escalda os ossos e a costela 10 min e passa por água.",
+        "Junta os aromáticos tostados, o daikon, o sal e o açúcar e deixa em lume brando ~4 h, até a carne estar tenra. Tira sempre a gordura e a espuma.",
+        "Tira a costela, junta mais água e as especiarias tostadas e tempera com a base de phở, o molho de peixe e sal/MSG. Deixa mais 30 min.",
+        "Tira os aromáticos e o daikon e coa as especiarias.",
+        "Monta as taças com a massa, a costela e os acompanhamentos."
+      ]
+    }
+  ],
+  "logs": []
+}

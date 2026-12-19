@@ -1,0 +1,139 @@
+{
+  "id": "bun-thit-nuong",
+  "title": "Bún thịt nướng (taça vietnamita de vaca e aletria de arroz)",
+  "image": "bun-thit-nuong.jpg",
+  "tags": [
+    "Vietnamita",
+    "Asiática",
+    "Vaca",
+    "Massa"
+  ],
+  "estimated": "Quantidades estimadas",
+  "sources": [
+    {
+      "name": "@taimaai",
+      "url": "https://www.instagram.com/reel/DhHGS_AsEIU/"
+    }
+  ],
+  "info": [
+    "2–3 pessoas",
+    "~30 min + marinada",
+    "Frigideira de ferro fundido"
+  ],
+  "warning": "Quantidades estimadas, por confirmar. No vídeo ela deita tudo a olho e não diz medidas. Os ingredientes e os passos vêm do vídeo; as quantidades são estimativa minha. A variante em baixo tem quantidades escritas pela autora.",
+  "intro": "Vazia marinada com molho de peixe, molho de ostra, alho e leite condensado, selada em lume muito forte para caramelizar. Vai sobre aletria de arroz fria com muita alface, pepino e alho frito.",
+  "ingredients": [
+    {
+      "group": "Marinada e carne",
+      "items": [
+        "~500 g de vazia (flank steak) às tiras finas",
+        "1 cebola às meias-luas finas",
+        "1 cabeça de alho picado (~8–10 dentes; ela usa bastante)",
+        "~1,5 c. sopa de molho de peixe",
+        "~1,5 c. sopa de molho de ostra",
+        "~1 c. sopa de leite condensado"
+      ]
+    },
+    {
+      "group": "Para montar",
+      "items": [
+        "~200 g de aletria de arroz (bún)",
+        "1 alface romana grande, em folhas",
+        "1 pepino às rodelas",
+        "Alho frito (ela usa de frasco)",
+        "Opcional: azeite de cebolinho para a aletria"
+      ]
+    }
+  ],
+  "steps": [
+    "Marinar: junta a carne, a cebola, o alho, o molho de peixe, o molho de ostra e o leite condensado. Mistura bem com as mãos e deixa no frigorífico pelo menos 30 min, ou de um dia para o outro.",
+    "Aletria: coze a aletria em água a ferver o tempo indicado no pacote (normalmente 5–7 min). Escorre e passa por água fria.",
+    "Carne: aquece a frigideira de ferro fundido até começar a fumegar. Sela a carne e a cebola por lotes, 1–2 min de cada lado, até caramelizar. Não enchas a frigideira, senão a carne coze em vez de tostar.",
+    "Montar: alface no fundo da taça, aletria por cima e um fio de azeite de cebolinho, se usares. Depois a carne com o suco da frigideira, o pepino ao lado e alho frito por cima."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante com quantidades: bún bò",
+      "sources": [
+        {
+          "name": "@jeannieats_",
+          "url": "https://www.instagram.com/reel/DgAn5wcyqL0/"
+        }
+      ],
+      "info": [
+        "Por taça"
+      ],
+      "intro": "O mesmo prato, mas com as quantidades escritas pela autora. Leva açúcar e erva-príncipe em vez de leite condensado. Serve de referência para afinar a versão de cima.",
+      "ingredients": [
+        {
+          "group": "Marinada (para ~450 g de vazia)",
+          "items": [
+            "450 g de vazia (flank) em fatias finas, cortadas contra o fio",
+            "2 c. sopa de açúcar",
+            "2 c. sopa de molho de peixe",
+            "1 c. sopa de molho de ostra",
+            "1 c. sopa de óleo (ela usa óleo de abacate)",
+            "1 c. sopa de chalota picada",
+            "2 c. sopa de erva-príncipe picada",
+            "1 c. sopa de alho picado",
+            "1 pitada de pimenta preta"
+          ]
+        },
+        {
+          "group": "Por taça",
+          "items": [
+            "1 dose de aletria de arroz",
+            "1 dose de carne",
+            "1 chávena de alface (~50 g)",
+            "¼ chávena de rebentos de feijão escaldados",
+            "¼ chávena de cenoura em pickle (ou cenoura em juliana)",
+            "¼ chávena de pepino em juliana",
+            "Coentros e hortelã",
+            "Amendoim picado",
+            "Nước chấm (molho de peixe para temperar) a gosto"
+          ]
+        }
+      ],
+      "steps": [
+        "Marina a carne com todos os ingredientes da marinada pelo menos 30 min.",
+        "Enquanto marina, prepara os vegetais.",
+        "Coze a aletria 5–7 min e passa por água fria.",
+        "Cozinha a carne por lotes, sem encher a frigideira, senão fica cinzenta em vez de tostar.",
+        "Junta tudo na taça, rega com nước chấm e mistura."
+      ]
+    },
+    {
+      "title": "Variante: marinada de erva-príncipe (por cada 450 g de carne)",
+      "sources": [
+        {
+          "name": "@cantbetam_ed",
+          "url": "https://www.instagram.com/reel/DcMRH3xstrK/"
+        }
+      ],
+      "info": [
+        "Para porco, frango ou vaca"
+      ],
+      "intro": "Marinada simples de erva-príncipe para grelhar qualquer carne, com quantidades por cada 450 g. Serve de base para afinar a receita de cima.",
+      "ingredients": [
+        {
+          "group": "Por cada 450 g de carne",
+          "items": [
+            "2 c. sopa de erva-príncipe muito picada",
+            "2 c. sopa de açúcar",
+            "1 c. sopa de molho de ostra",
+            "1–2 c. sopa de molho de peixe (a gosto)",
+            "~1 c. chá de pimenta preta",
+            "Malagueta tailandesa picada a gosto",
+            "2 dentes de alho picados"
+          ]
+        }
+      ],
+      "steps": [
+        "Mistura tudo, envolve a carne e deixa marinar (o ideal são umas horas).",
+        "Grelha ou salteia em lume muito forte."
+      ]
+    }
+  ],
+  "logs": []
+}

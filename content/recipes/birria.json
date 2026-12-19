@@ -1,0 +1,115 @@
+{
+  "id": "birria",
+  "title": "Tacos de birria",
+  "image": "birria-tacos.jpg",
+  "tags": [
+    "Mexicana",
+    "Vaca"
+  ],
+  "sources": [
+    {
+      "name": "@noor.baqtiar",
+      "url": "https://www.instagram.com/reel/DhCQYtNhYzj/"
+    }
+  ],
+  "info": [
+    "~2 h",
+    "Panela de pressão",
+    "Liquidificadora"
+  ],
+  "intro": "Carne de vaca estufada num molho de chiles secos, desfiada e metida em tortilhas de milho estaladiças com queijo, servidas com o caldo (consommé) para molhar.",
+  "ingredients": [
+    {
+      "group": "Carne e molho",
+      "items": [
+        "~900 g de acém de vaca + ~700 g de chambão com osso",
+        "6 chiles guajillo, 5 chiles ancho e 5 chiles de árbol (secos)",
+        "3 folhas de louro pequenas",
+        "1 c. sopa de pimenta preta em grão",
+        "4 cravinhos",
+        "1 c. sopa de sementes de coentros",
+        "1 pau de canela",
+        "12 dentes de alho",
+        "5 tomates grandes",
+        "1 cebola branca cortada ao meio",
+        "1 c. chá de vinagre de sidra",
+        "2 c. chá de cominhos em pó",
+        "1 c. sopa de orégãos secos",
+        "Sal e pimenta preta moída q.b.",
+        "~1,4 L de água + 0,5–0,7 L extra, se for preciso",
+        "Óleo para selar e untar"
+      ]
+    },
+    {
+      "group": "Para montar",
+      "items": [
+        "Tortilhas de milho",
+        "Queijo oaxaca (alternativa: mozzarella)",
+        "Cebola branca e coentros picados",
+        "Gomos de lima"
+      ]
+    }
+  ],
+  "steps": [
+    "Preparar: tira os pés aos chiles e deita fora as sementes. Torra a seco o louro, a pimenta em grão, os cravinhos, os coentros e a canela até cheirarem bem. Reserva.",
+    "Molho: numa panela, junta 1,4 L de água, os chiles, as especiarias torradas, o alho, os tomates e a cebola. Deixa ferver 15 min, até amolecer. Tritura os sólidos com cerca de 700 ml da água da cozedura até ficar liso.",
+    "Selar a carne: tempera bem a carne com sal e pimenta e sela-a em lume forte com um pouco de óleo, por lotes, até alourar dos dois lados.",
+    "Cozinhar: põe a carne toda na panela de pressão e junta o molho. Passa a liquidificadora por 0,5–0,7 L de água e junta o que for preciso. Mistura o vinagre, os cominhos, os orégãos e o sal. Não passes da linha máxima da panela.",
+    "Cozinha ~10 min em lume forte e depois 40 min em lume brando, sempre com pressão. Desliga e deixa a pressão sair naturalmente antes de abrir.",
+    "Desfiar: tira a carne do caldo, deita fora os ossos e desfia. Junta caldo suficiente para ficar suculenta (~500 ml) e retifica os temperos.",
+    "Montar: passa cada tortilha pela gordura que fica à superfície do caldo e põe-na numa frigideira levemente untada. Junta queijo, ~3 c. sopa de carne, cebola e coentros. Dobra ao meio e cozinha dos dois lados até ficar estaladiça e o queijo derreter.",
+    "Serve com o caldo para molhar e gomos de lima."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: birria de res no tacho",
+      "sources": [
+        {
+          "name": "@itzangiemacias",
+          "url": "https://www.instagram.com/reel/DezxXOFSo2t/"
+        }
+      ],
+      "info": [
+        "~5 h",
+        "Tacho normal"
+      ],
+      "warning": "Atenção ao sal: no total são 5 c. sopa (3 no molho e 2 na água). Prova antes de juntar tudo.",
+      "intro": "Versão mais simples: só chiles guajillo, carne cozida em lume brando 4–5 h. Serve-se em prato com arroz e tortilhas.",
+      "ingredients": [
+        {
+          "group": "Molho",
+          "items": [
+            "2 tomates chucha (roma)",
+            "20 chiles guajillo",
+            "6 dentes de alho",
+            "2 c. sopa de pimenta preta em grão",
+            "3 c. sopa de orégãos",
+            "3 c. sopa de sal",
+            "½ c. chá de gengibre em pó",
+            "120 ml de vinagre branco",
+            "120 ml de água"
+          ]
+        },
+        {
+          "group": "Carne",
+          "items": [
+            "~1,8 kg de acém",
+            "~1,9 L de água",
+            "2 c. sopa de sal",
+            "1 cebola branca inteira",
+            "1 cabeça de alho",
+            "4 folhas de louro"
+          ]
+        }
+      ],
+      "steps": [
+        "Coze os tomates e os chiles em água até amolecerem. Passa tudo para a liquidificadora com o alho, a pimenta, os orégãos, o sal, o gengibre, o vinagre e a água, e tritura até ficar liso.",
+        "Põe a carne num tacho grande, em lume médio, com a água e 2 c. sopa de sal. Ao fim de ~25 min, tira a espuma da superfície.",
+        "Baixa o lume e junta o molho, a cebola, a cabeça de alho e o louro.",
+        "Coze tapado em lume brando 4–5 h, até a carne estar tenra. Vai provando e acerta o sal."
+      ]
+    }
+  ],
+  "logs": []
+}

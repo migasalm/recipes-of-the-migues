@@ -1,0 +1,76 @@
+{
+  "id": "pozole",
+  "title": "Pozole rojo",
+  "image": "pozole.jpg",
+  "tags": [
+    "Mexicana",
+    "Porco",
+    "Sopas"
+  ],
+  "sources": [
+    {
+      "name": "@isabeleats",
+      "url": "https://www.instagram.com/reel/Dgav_8yhUPP/"
+    },
+    {
+      "name": "receita no site",
+      "url": "https://www.isabeleats.com/red-posole-recipe"
+    }
+  ],
+  "info": [
+    "10 doses",
+    "~3 h"
+  ],
+  "intro": "Guisado mexicano de porco e milho hominy num caldo de chiles vermelhos, servido com couve, rabanete, cebola, orégãos e lima.",
+  "ingredients": [
+    {
+      "group": "Molho de chiles",
+      "items": [
+        "~950 ml de água, dividida (700 ml + 250 ml)",
+        "6 chiles guajillo, sem pé nem sementes",
+        "4 chiles ancho, sem pé nem sementes",
+        "2 chiles de árbol, sem pé (sem sementes para picar menos)",
+        "1 c. sopa de chili em pó",
+        "2 c. chá de cominhos",
+        "1½ c. chá de sal grosso",
+        "4 dentes de alho",
+        "8 g de chocolate mexicano (opcional)"
+      ]
+    },
+    {
+      "group": "Guisado",
+      "items": [
+        "~1,1 kg de pá de porco em pedaços de ~10 cm",
+        "1 c. sopa de sal grosso",
+        "1 c. chá de pimenta preta",
+        "2 c. sopa de óleo",
+        "1,4 L de caldo (galinha, legumes ou vaca)",
+        "3 latas de milho hominy (~425 g cada), escorrido e passado por água",
+        "1 c. sopa de orégãos mexicanos secos"
+      ]
+    },
+    {
+      "group": "Para servir",
+      "items": [
+        "Couve ripada fina",
+        "Coentros e cebola picada",
+        "Gomos de lima",
+        "Rabanetes às rodelas",
+        "Orégãos secos"
+      ]
+    }
+  ],
+  "steps": [
+    "Coze os chiles em 700 ml de água. Tira do lume, tapa e deixa amolecer ~15 min.",
+    "Tritura os chiles com a água da demolha, os outros 250 ml de água, o chili em pó, os cominhos, o sal, o alho e o chocolate, 2–3 min, até ficar liso.",
+    "Tempera a carne com sal e pimenta e aloura-a de todos os lados no óleo, num tacho grande, em lume médio-alto.",
+    "Junta o molho e raspa o fundo. Junta o caldo, o milho e os orégãos.",
+    "Deixa levantar fervura, baixa o lume, tapa e coze ~2½ h, até a carne estar muito tenra.",
+    "Desfia a carne dentro do tacho e acerta o sal.",
+    "Serve com os acompanhamentos."
+  ],
+  "tip": "O chocolate dá profundidade sem adocicar. Acém de vaca funciona igual; com coxas de frango são só ~40 min. Para ficar mais caldoso, junta mais caldo no fim. O milho hominy encontra-se em lojas latinas ou online.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

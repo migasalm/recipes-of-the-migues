@@ -1,0 +1,58 @@
+{
+  "id": "salada-frango",
+  "title": "Salada vietnamita de frango com alho estaladiço",
+  "image": "salada-frango.jpg",
+  "tags": [
+    "Vietnamita",
+    "Asiática",
+    "Frango",
+    "Saladas",
+    "Massa"
+  ],
+  "sources": [
+    {
+      "name": "@culinarylion",
+      "url": "https://www.instagram.com/reel/Dgdsf3NtxZC/"
+    }
+  ],
+  "info": [
+    "~20 min",
+    "+ 30 min no frio (opcional)"
+  ],
+  "intro": "Salada fria de couve, cenoura, ervas e frango desfiado, com massa de feijão mungo, amendoim e alho frito, num molho cremoso e picante. Boa para aproveitar coxas de frango que sobraram.",
+  "ingredients": [
+    {
+      "group": "Salada",
+      "items": [
+        "1 molho de coentros picado",
+        "½ molho de hortelã picada",
+        "~130 g de pepino picado (1 chávena)",
+        "~110 g de cenoura ralada (1 chávena)",
+        "~210 g de couve ripada fininho (3 chávenas)",
+        "~340 g de coxas de frango cozinhadas, desfiadas",
+        "1 pacote de massa de feijão mungo (glass noodles)",
+        "2 c. sopa de alho frito",
+        "¼ chávena de amendoim picado (~35 g)"
+      ]
+    },
+    {
+      "group": "Molho",
+      "items": [
+        "60 ml de nước chấm (molho de peixe preparado para molhar)",
+        "2 c. sopa de molho picante Chin-Su (ou outro molho de malagueta)",
+        "1 c. sopa de molho de soja",
+        "2 c. sopa de maionese",
+        "1 c. sopa de sumo de lima"
+      ]
+    }
+  ],
+  "steps": [
+    "Numa taça grande, junta a couve, a cenoura, o pepino, os coentros, a hortelã e o frango.",
+    "Demolha a massa em água quente 5–8 min, até ficar macia. Passa por água fria e escorre bem.",
+    "Mistura o molho e deita-o sobre a salada. Junta a massa, o alho frito e o amendoim e envolve bem.",
+    "Se tiveres paciência, deixa 30 min no frigorífico para a massa absorver o molho."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}

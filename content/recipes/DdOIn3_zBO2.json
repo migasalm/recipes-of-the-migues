@@ -1,0 +1,142 @@
+{
+  "id": "DdOIn3_zBO2",
+  "title": "Kimchi jjigae (guisado coreano de kimchi)",
+  "image": "DdOIn3_zBO2.jpg",
+  "tags": [
+    "Coreana",
+    "Asiática",
+    "Porco",
+    "Sopas"
+  ],
+  "sources": [
+    {
+      "name": "@geoff.garlic",
+      "url": "https://www.instagram.com/reel/DdOIn3_zBO2/"
+    }
+  ],
+  "info": [
+    "4–5 pessoas",
+    "~35 min"
+  ],
+  "intro": "Guisado coreano de kimchi com entremeada de porco e tofu, num caldo picante de dashi. Simples e muito reconfortante.",
+  "ingredients": [
+    {
+      "group": "Guisado",
+      "items": [
+        "2 c. chá de hondashi",
+        "720 ml de água",
+        "10 g de óleo de sésamo",
+        "4 dentes de alho picados",
+        "200 g de entremeada de porco",
+        "400 g de kimchi",
+        "150 g de tofu médio-firme",
+        "20 g de cebolinho"
+      ]
+    },
+    {
+      "group": "Molho",
+      "items": [
+        "10 ml de molho de soja",
+        "2 c. sopa de gochugaru (metade se não gostares de picante)",
+        "1 c. sopa de gochujang",
+        "15 ml de molho de peixe",
+        "10 ml de óleo de sésamo"
+      ]
+    }
+  ],
+  "steps": [
+    "Mistura os ingredientes do molho.",
+    "Pica o alho e corta a entremeada aos pedaços pequenos.",
+    "Salteia a entremeada com o alho no óleo de sésamo.",
+    "Junta o kimchi e o molho e salteia mais uns minutos.",
+    "Junta a água e o hondashi e deixa ferver devagar 20 min (1 h ainda melhor).",
+    "Prova: se estiver salgado, junta água; se estiver fraco, deixa reduzir.",
+    "Junta o tofu e coze mais 5 min.",
+    "Acaba com cebolinho e um fio de óleo de sésamo. Serve com arroz."
+  ],
+  "notes": [],
+  "variants": [
+    {
+      "title": "Variante: kimchi jjigae com vaca, enoki e tofu macio",
+      "sources": [
+        {
+          "name": "@kaycee.cooks",
+          "url": "https://www.instagram.com/reel/Db71tEvTkmG/"
+        }
+      ],
+      "info": [
+        "Sem quantidades"
+      ],
+      "intro": "Versão com vaca em fatias finas em vez de entremeada, cogumelos enoki e tofu macio. A autora não dá quantidades: usa as da receita de cima como referência.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "Óleo",
+            "Alho picado",
+            "Cebola às tiras",
+            "Kimchi",
+            "Vaca em fatias finas",
+            "Gochujang",
+            "Óleo de sésamo",
+            "Água",
+            "Molho de soja",
+            "Gochugaru",
+            "Cogumelos enoki",
+            "Tofu macio (sundubu)",
+            "Cebolinho e sésamo",
+            "Arroz, para servir"
+          ]
+        }
+      ],
+      "steps": [
+        "Aquece o óleo num tacho e salteia o alho e a cebola.",
+        "Junta o kimchi e cozinha uns minutos.",
+        "Junta a vaca e cozinha até estar feita.",
+        "Junta o gochujang, o óleo de sésamo e a água e mexe bem.",
+        "Tempera com soja e gochugaru e deixa ferver. Prova e ajusta.",
+        "Põe o enoki e o tofu por cima e deixa ferver devagar uns minutos.",
+        "Acaba com cebolinho e sésamo e serve com arroz."
+      ]
+    },
+    {
+      "title": "Variante: kimchi jjigae com spam (do marido da Sarah)",
+      "sources": [
+        {
+          "name": "@sarahhjhwang",
+          "url": "https://www.instagram.com/reel/DeKKTguuG6A/"
+        }
+      ],
+      "info": [
+        "3–4 pessoas"
+      ],
+      "intro": "Versão caseira com entremeada e spam, sumo de kimchi e caldo de anchova e alga.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "2 chávenas de kimchi",
+            "~225 g de entremeada de porco",
+            "½ lata de spam",
+            "120 ml de sumo de kimchi",
+            "480–720 ml de caldo de anchova e alga (ou água)",
+            "½ bloco de tofu",
+            "½ cebola",
+            "2 cebolinhos",
+            "2 dentes de alho picados",
+            "1 c. sopa de gochugaru",
+            "1 c. sopa de gochujang",
+            "1 c. sopa de soja para sopa (guk-ganjang)",
+            "1 c. chá de açúcar (opcional, se o kimchi estiver muito ácido)"
+          ]
+        }
+      ],
+      "steps": [
+        "Salteia a entremeada, a cebola, o alho e o kimchi.",
+        "Junta os temperos e depois o caldo e o sumo de kimchi, e deixa ferver devagar.",
+        "Tira o excesso de gordura e acaba com o tofu, o spam e o cebolinho."
+      ]
+    }
+  ],
+  "logs": []
+}
