@@ -118,3 +118,23 @@ export async function deleteNote(recipeId: string, noteId: string) {
   const { error } = await supabase.from("recipe_notes").delete().eq("recipe_id", recipeId).eq("id", noteId);
   if (error) throw error;
 }
+
+/* ---------- Everything a recipe page needs, in one go (server side) ---------- */
+
+export type RecipeSocial = {
+  dbReady: boolean;
+  failed: boolean;
+  ratings: PersonRating[];
+  notes: SiteNote[];
+  logs: CookLog[];
+};
+
+export async function getRecipeSocial(recipeId: string): Promise<RecipeSocial> {
+  if (!supabase) return { dbReady: false, failed: false, ratings: [], notes: [], logs: [] };
+  try {
+    const [ratings, notes, logs] = await Promise.all([listRatings(recipeId), listNotes(recipeId), listLogs(recipeId)]);
+    return { dbReady: true, failed: false, ratings, notes, logs };
+  } catch {
+    return { dbReady: true, failed: true, ratings: [], notes: [], logs: [] };
+  }
+}

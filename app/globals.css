@@ -114,3 +114,5 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .login-card label { display: grid; gap: 6px; font-weight: 600; }
 .login-card input { border: 1px solid var(--line); background: var(--bg); border-radius: 10px; padding: 10px 12px; min-height: 46px; }
 .login-error { color: var(--red); margin: 0; font-weight: 600; }
+.hero-loading { height: 46vh; animation: pulse 1s ease-in-out infinite alternate; }
+@keyframes pulse { from { opacity: .6; } to { opacity: 1; } }

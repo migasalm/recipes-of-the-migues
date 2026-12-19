@@ -4,11 +4,11 @@ import CookLog from "@/components/CookLog";
 import Notes from "@/components/Notes";
 import RecipeBody from "@/components/RecipeBody";
 import RecipeRating from "@/components/RecipeRating";
-import { getRecipe, getRecipes } from "@/lib/recipes";
+import { getRecipeSocial } from "@/lib/db";
+import { getRecipe } from "@/lib/recipes";
 
-export function generateStaticParams() {
-  return getRecipes().map((r) => ({ id: r.id }));
-}
+// Rendered on each visit, so ratings, notes and logs arrive with the page.
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const r = getRecipe((await params).id);
@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 export default async function RecipePage({ params }: { params: Promise<{ id: string }> }) {
   const r = getRecipe((await params).id);
   if (!r) notFound();
+  const social = await getRecipeSocial(r.id);
 
   return (
     <>
@@ -30,14 +31,14 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
       <img className="hero" src={`/img/${r.image}`} alt={r.title} />
       <article className="rec">
         <h1>{r.title}</h1>
-        <RecipeRating recipeId={r.id} />
+        <RecipeRating recipeId={r.id} initial={social.ratings} dbReady={social.dbReady} failed={social.failed} />
         <RecipeBody recipe={r} tickKey={r.id} />
 
         <h2>As minhas notas</h2>
-        <Notes recipeId={r.id} repoNotes={r.notes} />
+        <Notes recipeId={r.id} repoNotes={r.notes} initial={social.notes} dbReady={social.dbReady} failed={social.failed} />
 
         <h2>Quando a fizemos</h2>
-        <CookLog recipeId={r.id} repoLogs={r.logs} />
+        <CookLog recipeId={r.id} repoLogs={r.logs} initial={social.logs} dbReady={social.dbReady} failed={social.failed} />
 
         {r.variants.map((v, i) => (
           <section className="var" key={i}>

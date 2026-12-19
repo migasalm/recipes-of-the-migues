@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { useWho } from "@/lib/useWho";
 import Stars from "./Stars";
 import WhoPicker from "./WhoPicker";
@@ -8,19 +9,21 @@ import WhoPicker from "./WhoPicker";
 type PersonRating = { who: string; rating: number };
 
 /** Our rating for the recipe: each of us gives stars, the page shows everyone's and the average. */
-export default function RecipeRating({ recipeId }: { recipeId: string }) {
+export default function RecipeRating({
+  recipeId,
+  initial,
+  dbReady,
+  failed,
+}: {
+  recipeId: string;
+  initial: PersonRating[];
+  dbReady: boolean;
+  failed: boolean;
+}) {
   const { who, loaded } = useWho();
-  const [ratings, setRatings] = useState<PersonRating[]>([]);
-  const [ready, setReady] = useState<boolean | null>(null);
-  const [failed, setFailed] = useState(false);
+  const router = useRouter();
+  const [ratings, setRatings] = useState<PersonRating[]>(initial);
   const [hover, setHover] = useState(0);
-
-  useEffect(() => {
-    fetch(`/api/ratings/${recipeId}`, { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d) => { setRatings(d.ratings); setReady(d.dbReady); })
-      .catch(() => setFailed(true));
-  }, [recipeId]);
 
   const mine = ratings.find((r) => r.who === who)?.rating ?? 0;
 
@@ -37,6 +40,7 @@ export default function RecipeRating({ recipeId }: { recipeId: string }) {
         body: JSON.stringify({ who, rating: value }),
       });
       if (!res.ok) throw new Error();
+      router.refresh(); // so the home page shows the new average
     } catch {
       setRatings(before);
       alert("Não consegui guardar a nota. Tenta outra vez.");
@@ -44,7 +48,7 @@ export default function RecipeRating({ recipeId }: { recipeId: string }) {
   };
 
   if (failed) return <p className="muted">Não consegui carregar as notas (estrelas). Confirma que correste o supabase/schema.sql.</p>;
-  if (ready === false || !loaded) return null;
+  if (!dbReady || !loaded) return null;
   const avg = ratings.length ? ratings.reduce((s, r) => s + r.rating, 0) / ratings.length : 0;
 
   return (

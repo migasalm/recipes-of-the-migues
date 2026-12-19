@@ -1,26 +1,31 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { useWho } from "@/lib/useWho";
 import WhoPicker from "./WhoPicker";
 
 type SiteNote = { id: string; who: string; text: string; created_at: string };
 
 /** "As minhas notas": notes from the recipe file plus notes written on the site. */
-export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoNotes: string[] }) {
+export default function Notes({
+  recipeId,
+  repoNotes,
+  initial,
+  dbReady,
+  failed,
+}: {
+  recipeId: string;
+  repoNotes: string[];
+  initial: SiteNote[];
+  dbReady: boolean;
+  failed: boolean;
+}) {
+  const router = useRouter();
   const { who } = useWho();
-  const [notes, setNotes] = useState<SiteNote[]>([]);
-  const [ready, setReady] = useState<boolean | null>(null);
-  const [failed, setFailed] = useState(false);
+  const [notes, setNotes] = useState<SiteNote[]>(initial);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
-
-  useEffect(() => {
-    fetch(`/api/notes/${recipeId}`, { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d) => { setNotes(d.notes); setReady(d.dbReady); })
-      .catch(() => setFailed(true));
-  }, [recipeId]);
 
   const add = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -33,7 +38,7 @@ export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoN
     });
     if (res.ok) {
       const { note } = await res.json();
-      setNotes((n) => [...n, note]);
+      setNotes((n) => [...n, note]); router.refresh();
       setText("");
     }
     setBusy(false);
@@ -42,7 +47,7 @@ export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoN
   const remove = async (id: string) => {
     if (!confirm("Apagar esta nota?")) return;
     const res = await fetch(`/api/notes/${recipeId}?note=${encodeURIComponent(id)}`, { method: "DELETE" });
-    if (res.ok) setNotes((n) => n.filter((x) => x.id !== id));
+    if (res.ok) { setNotes((n) => n.filter((x) => x.id !== id)); router.refresh(); }
   };
 
   const empty = repoNotes.length === 0 && notes.length === 0;
@@ -63,7 +68,7 @@ export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoN
         </ul>
       )}
       {failed && <p className="muted">Não consegui carregar as notas do site. Confirma que correste o supabase/schema.sql.</p>}
-      {ready && (
+      {dbReady && !failed && (
         <form className="note-form" onSubmit={add}>
           {!who && <WhoPicker />}
           <input value={text} onChange={(e) => setText(e.target.value)} placeholder="Nova nota (ex.: usar metade do sal)" maxLength={2000} aria-label="Nova nota" />

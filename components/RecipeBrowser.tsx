@@ -9,7 +9,15 @@ import SearchBar from "./SearchBar";
 
 const FILTER_KEY = "lr-filter";
 
-export default function RecipeBrowser({ recipes, filters }: { recipes: RecipeSummary[]; filters: string[] }) {
+export default function RecipeBrowser({
+  recipes,
+  filters,
+  ratings,
+}: {
+  recipes: RecipeSummary[];
+  filters: string[];
+  ratings: Record<string, number>; // our average per recipe
+}) {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("Todas");
 
@@ -20,15 +28,6 @@ export default function RecipeBrowser({ recipes, filters }: { recipes: RecipeSum
       if (saved && filters.includes(saved)) setFilter(saved);
     } catch {}
   }, [filters]);
-
-  // Our average rating per recipe, shown on the cards.
-  const [ratings, setRatings] = useState<Record<string, number>>({});
-  useEffect(() => {
-    fetch("/api/ratings", { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d) => setRatings(d.averages))
-      .catch(() => {});
-  }, []);
 
   const pick = (f: string) => {
     setFilter(f);
