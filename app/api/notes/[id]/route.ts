@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { addNote, dbReady, deleteNote, listNotes } from "@/lib/db";
+import { PEOPLE } from "@/lib/people";
 import { getRecipe } from "@/lib/recipes";
 
 export const dynamic = "force-dynamic";
@@ -18,6 +19,7 @@ export async function POST(req: Request, { params }: Ctx) {
   const text = String(body?.text ?? "").trim().slice(0, 2000);
   const who = String(body?.who ?? "").trim().slice(0, 40) || "—";
   if (!text) return NextResponse.json({ error: "empty" }, { status: 400 });
+  if (!(PEOPLE as readonly string[]).includes(who)) return NextResponse.json({ error: "bad-who" }, { status: 400 });
   return NextResponse.json({ note: await addNote(id, who, text) }, { status: 201 });
 }
 

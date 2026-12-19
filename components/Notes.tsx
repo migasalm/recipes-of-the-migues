@@ -2,14 +2,16 @@
 
 import { useEffect, useState } from "react";
 import { useWho } from "@/lib/useWho";
+import WhoPicker from "./WhoPicker";
 
 type SiteNote = { id: string; who: string; text: string; created_at: string };
 
 /** "As minhas notas": notes from the recipe file plus notes written on the site. */
 export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoNotes: string[] }) {
-  const [who] = useWho();
+  const { who } = useWho();
   const [notes, setNotes] = useState<SiteNote[]>([]);
   const [ready, setReady] = useState<boolean | null>(null);
+  const [failed, setFailed] = useState(false);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -17,7 +19,7 @@ export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoN
     fetch(`/api/notes/${recipeId}`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((d) => { setNotes(d.notes); setReady(d.dbReady); })
-      .catch(() => setReady(false));
+      .catch(() => setFailed(true));
   }, [recipeId]);
 
   const add = async (e: React.FormEvent) => {
@@ -60,10 +62,12 @@ export default function Notes({ recipeId, repoNotes }: { recipeId: string; repoN
           ))}
         </ul>
       )}
+      {failed && <p className="muted">Não consegui carregar as notas do site. Confirma que correste o supabase/schema.sql.</p>}
       {ready && (
         <form className="note-form" onSubmit={add}>
+          {!who && <WhoPicker />}
           <input value={text} onChange={(e) => setText(e.target.value)} placeholder="Nova nota (ex.: usar metade do sal)" maxLength={2000} aria-label="Nova nota" />
-          <button type="submit" className="btn" disabled={busy || !text.trim()}>Juntar</button>
+          <button type="submit" className="btn" disabled={busy || !text.trim() || !who}>Juntar</button>
         </form>
       )}
     </div>

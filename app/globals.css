@@ -84,7 +84,10 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .rate-me { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; }
 .rate-me span { margin-right: 6px; font-weight: 600; }
 .rate-me button { border: 0; background: none; font-size: 30px; line-height: 1; color: var(--sun); min-width: 44px; min-height: 44px; cursor: pointer; padding: 0; }
-.who { display: grid; gap: 6px; font-weight: 600; font-size: 14px; max-width: 340px; }
+.who { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; }
+.who span { font-weight: 600; margin-right: 2px; }
+.who button { border: 1px solid var(--line); background: var(--card); border-radius: 99px; min-height: 40px; padding: 0 16px; font-weight: 600; cursor: pointer; }
+.who button[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
 
 /* Notes on the site */
 .notes-empty { margin: 0 0 10px; }
@@ -92,7 +95,8 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .notes li { margin: 4px 0; }
 .note-who { font-size: 14px; }
 .note-del { border: 0; background: none; color: var(--mute); text-decoration: underline; cursor: pointer; font-size: 13px; padding: 0; }
-.note-form { display: flex; gap: 8px; }
+.note-form { display: flex; flex-wrap: wrap; gap: 8px; }
+.note-form .who { flex-basis: 100%; }
 .note-form input { flex: 1; border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 10px 12px; min-height: 46px; }
 .log-del { margin-left: auto; border: 0; background: none; color: var(--mute); text-decoration: underline; cursor: pointer; font-size: 14px; min-height: 32px; }
 .log-form { display: grid; gap: 10px; border: 1px solid var(--line); border-radius: 14px; padding: 14px; }

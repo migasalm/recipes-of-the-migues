@@ -3,36 +3,38 @@
 import { useEffect, useState } from "react";
 import { useWho } from "@/lib/useWho";
 import Stars from "./Stars";
-import WhoField from "./WhoField";
+import WhoPicker from "./WhoPicker";
 
 type PersonRating = { who: string; rating: number };
 
 /** Our rating for the recipe: each of us gives stars, the page shows everyone's and the average. */
 export default function RecipeRating({ recipeId }: { recipeId: string }) {
-  const [who] = useWho();
+  const { who, loaded } = useWho();
   const [ratings, setRatings] = useState<PersonRating[]>([]);
   const [ready, setReady] = useState<boolean | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     fetch(`/api/ratings/${recipeId}`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((d) => { setRatings(d.ratings); setReady(d.dbReady); })
-      .catch(() => setReady(false));
+      .catch(() => setFailed(true));
   }, [recipeId]);
 
-  const mine = ratings.find((r) => r.who === who.trim())?.rating ?? 0;
+  const mine = ratings.find((r) => r.who === who)?.rating ?? 0;
 
   const rate = async (n: number) => {
     const value = n === mine ? null : n; // tap your current star again to clear it
     const res = await fetch(`/api/ratings/${recipeId}`, {
       method: "PUT",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ who: who.trim(), rating: value }),
+      body: JSON.stringify({ who, rating: value }),
     });
     if (res.ok) setRatings((await res.json()).ratings);
   };
 
-  if (ready === false) return null;
+  if (failed) return <p className="muted">Não consegui carregar as notas (estrelas). Confirma que correste o supabase/schema.sql.</p>;
+  if (ready === false || !loaded) return null;
   const avg = ratings.length ? ratings.reduce((s, r) => s + r.rating, 0) / ratings.length : 0;
 
   return (
@@ -43,17 +45,15 @@ export default function RecipeRating({ recipeId }: { recipeId: string }) {
           <span className="muted"> · {ratings.map((r) => `${r.who} ${r.rating}`).join(" · ")}</span>
         </p>
       )}
-      {who.trim() ? (
-        <div className="rate-me" role="group" aria-label="A tua nota">
-          <span>A tua nota:</span>
+      <WhoPicker label="Nota de" />
+      {who && (
+        <div className="rate-me" role="group" aria-label={`Nota de ${who}`}>
           {[1, 2, 3, 4, 5].map((n) => (
             <button key={n} type="button" aria-pressed={n <= mine} aria-label={`${n} estrela${n > 1 ? "s" : ""}`} onClick={() => rate(n)}>
               {n <= mine ? "★" : "☆"}
             </button>
           ))}
         </div>
-      ) : (
-        <WhoField />
       )}
     </div>
   );
