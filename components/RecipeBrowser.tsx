@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { normalize } from "@/lib/text";
 import type { RecipeSummary } from "@/lib/types";
 import FilterChips from "./FilterChips";
+import RandomButton from "./RandomButton";
 import RecipeCard from "./RecipeCard";
 import SearchBar from "./SearchBar";
 
@@ -47,6 +48,8 @@ export default function RecipeBrowser({
           <p>{recipes.length} receitas, do Instagram e de blogs</p>
           <SearchBar value={query} onChange={setQuery} />
           <FilterChips filters={filters} active={filter} onPick={pick} />
+          {/* Picks from what is shown, so filter by "Asiática" first for a random Asian dish. */}
+          <RandomButton recipes={shown} />
         </div>
       </header>
       <main className="wrap">

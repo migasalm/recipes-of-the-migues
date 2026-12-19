@@ -116,3 +116,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .login-error { color: var(--red); margin: 0; font-weight: 600; }
 .hero-loading { height: 46vh; animation: pulse 1s ease-in-out infinite alternate; }
 @keyframes pulse { from { opacity: .6; } to { opacity: 1; } }
+
+/* Random pick */
+.random { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 14px; border: 2px dashed rgba(255,255,255,.6); background: none; color: #fff; border-radius: 14px; min-height: 52px; padding: 0 16px; font-weight: 700; font-size: 17px; cursor: pointer; text-align: left; }
+.random span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.random:hover { background: rgba(255,255,255,.12); }
+.random:disabled { opacity: .5; cursor: default; }
