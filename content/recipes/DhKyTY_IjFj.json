@@ -1,0 +1,49 @@
+{
+  "id": "DhKyTY_IjFj",
+  "title": "Sundubu jjigae (guisado coreano de tofu macio)",
+  "image": "DhKyTY_IjFj.jpg",
+  "tags": ["Coreana", "Asiática", "Porco", "Sopas"],
+  "estimated": "Quantidades estimadas",
+  "sources": [{ "name": "@mw.plates", "url": "https://www.instagram.com/reel/DhKyTY_IjFj/" }],
+  "warning": "A autora não dá a quantidade de kimchi, de água do arroz nem dos temperos finais. As que estão aqui são para um tacho de 2–3 pessoas; acerta a gosto.",
+  "info": ["2–3 pessoas", "~30 min", "Com arroz branco"],
+  "intro": "Guisado picante de tofu macio com entremeada tostada e kimchi, num caldo intenso de gochujang e gochugaru feito com a água de lavar o arroz. Leva ovos a cozer lá dentro e acaba com óleo de sésamo, óleo de malagueta e cebolinho.",
+  "ingredients": [
+    { "group": "Guisado", "items": [
+      "250 g de entremeada (ou acém/peito de vaca às fatias finas)",
+      "~150 g de kimchi picado",
+      "2 cebolinhos (parte branca e verde separadas)",
+      "1 cebola",
+      "5 dentes de alho picados",
+      "Cogumelos enoki (opcional)",
+      "400 g de tofu macio (sundubu / silken)",
+      "~600 ml de água de lavar o arroz",
+      "2 ovos",
+      "Tempero de cogumelos em pó e MSG, a gosto",
+      "Óleo de sésamo",
+      "Óleo de malagueta (opcional)"
+    ]},
+    { "group": "Pasta de tempero", "items": [
+      "2 c. sopa de gochujang",
+      "1 c. sopa de gochugaru (malagueta coreana em flocos)",
+      "1 c. sopa de molho de soja",
+      "1 c. sopa de molho de peixe",
+      "½ c. sopa de caldo de carne em pó",
+      "¾ c. chá de açúcar",
+      "Pimenta preta"
+    ]}
+  ],
+  "steps": [
+    "Mistura os ingredientes da pasta de tempero.",
+    "Frita a entremeada até ficar dourada. Tira-a e guarda a gordura no tacho.",
+    "Nessa gordura, salteia a cebola, a parte branca do cebolinho, o alho e o kimchi.",
+    "Volta a pôr a entremeada, junta a pasta de tempero e salteia 5 min.",
+    "Junta a água do arroz e tempera com o tempero de cogumelos e o MSG, a gosto.",
+    "Junta o enoki e o tofu às colheradas grandes e parte os ovos por cima. Deixa em lume brando até os ovos estarem cozidos.",
+    "Acaba com óleo de sésamo, óleo de malagueta e a parte verde do cebolinho. Serve com arroz bem quente."
+  ],
+  "tip": "A água de lavar o arroz é a segunda ou terceira água quando lavas o arroz: dá corpo ao caldo. Sem ela, usa água ou caldo de anchova.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}
