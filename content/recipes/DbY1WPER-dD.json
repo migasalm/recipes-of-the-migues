@@ -66,6 +66,58 @@
     "Volta a pôr a carne, junta os rebentos de soja, salteia 1 min e serve."
   ],
   "notes": [],
-  "variants": [],
+  "variants": [
+    {
+      "title": "Variante: chow mein de carne picada num só tacho (15 min)",
+      "sources": [
+        {
+          "name": "@fedbyange",
+          "url": "https://www.instagram.com/reel/Dg9DuLSSRRA/"
+        }
+      ],
+      "info": [
+        "4 pessoas",
+        "15 min",
+        "Um só tacho"
+      ],
+      "intro": "Versão rápida com carne picada em vez de bifinhos: a massa coze diretamente no molho, com os legumes verdes por cima, e no fim engrossa-se com amido.",
+      "ingredients": [
+        {
+          "group": "Ingredientes",
+          "items": [
+            "500 g de carne de vaca picada",
+            "2 cebolinhos (parte branca e verde separadas)",
+            "1 pedaço de gengibre do tamanho de um polegar",
+            "3 dentes de alho",
+            "1 c. sopa de óleo",
+            "240 ml de água (e mais um pouco se precisar)",
+            "150–200 g de massa de ovo seca",
+            "1 molho de legumes chineses (gai lan ou bok choy)",
+            "1 c. sopa de amido de milho + 2 c. sopa de água"
+          ]
+        },
+        {
+          "group": "Molho",
+          "items": [
+            "60 ml de molho de ostra",
+            "2 c. sopa de molho de soja",
+            "1 c. sopa de molho de soja escuro",
+            "1 c. sopa de vinho Shaoxing",
+            "1 c. sopa de açúcar"
+          ]
+        }
+      ],
+      "steps": [
+        "Mistura os ingredientes do molho e reserva.",
+        "Pica muito bem a parte branca do cebolinho, o gengibre e o alho e salteia no óleo até cheirar bem.",
+        "Junta a carne, desfaz e deixa alourar.",
+        "Junta o molho e a água e leva a ferver devagar.",
+        "Afunda a massa no líquido, põe os legumes por cima, tapa e coze 5 min.",
+        "Solta a massa para cada fio ficar no molho. Se parecer seco, junta um pouco de água.",
+        "Junta a mistura de amido e deixa mais 1 min, até ficar brilhante e espesso.",
+        "Acaba com a parte verde do cebolinho e serve."
+      ]
+    }
+  ],
   "logs": []
 }
