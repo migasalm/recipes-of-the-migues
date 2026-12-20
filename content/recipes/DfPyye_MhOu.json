@@ -1,0 +1,43 @@
+{
+  "id": "DfPyye_MhOu",
+  "title": "Udon tom yum cremoso com camarão",
+  "image": "DfPyye_MhOu.jpg",
+  "tags": ["Tailandesa", "Asiática", "Marisco", "Sopas", "Massa"],
+  "sources": [{ "name": "@justin_the_dustbin", "url": "https://www.instagram.com/reel/DfPyye_MhOu/" }],
+  "info": ["1 taça grande", "~20 min"],
+  "intro": "Udon grosso num caldo de tom yum picante e cremoso (nam prik pao e leite evaporado), com gambas, cogumelos, malagueta e muitos coentros. Por cima, uma gema crua e lima.",
+  "ingredients": [
+    { "group": "Caldo", "items": [
+      "1 pedaço de gengibre do tamanho de um polegar, esmagado",
+      "1 talo de erva-príncipe às rodelas",
+      "500 ml de caldo de galinha",
+      "1 c. sopa de nam prik pao (pasta tailandesa de malagueta)",
+      "Molho de peixe a gosto",
+      "Uma pitada de açúcar",
+      "Uma pitada de MSG",
+      "2–3 c. sopa de leite evaporado"
+    ]},
+    { "group": "Dentro da sopa", "items": [
+      "5 gambas grandes",
+      "Cogumelos shimeji ou enoki",
+      "2 malaguetas olho-de-pássaro",
+      "Uma mão-cheia de coentros picados",
+      "1 dose de udon"
+    ]},
+    { "group": "Por cima", "items": [
+      "1 gema de ovo",
+      "1 c. chá de óleo de malagueta",
+      "Lima"
+    ]}
+  ],
+  "steps": [
+    "Num tacho, junta o gengibre, a erva-príncipe, o caldo e o nam prik pao e leva a ferver.",
+    "Junta o molho de peixe, o leite evaporado e o açúcar (e o MSG) e deixa em lume brando.",
+    "Junta as gambas, os cogumelos, as malaguetas e os coentros e coze ~5 min, até as gambas estarem feitas.",
+    "Coze o udon como indica o pacote e põe-no numa taça funda.",
+    "Deita a sopa por cima e acaba com a gema, o óleo de malagueta e a lima."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}
