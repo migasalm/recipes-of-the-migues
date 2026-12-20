@@ -1,0 +1,33 @@
+{
+  "id": "DfaM5yQRPRk",
+  "title": "Yang chun mian (sopa simples de massa chinesa)",
+  "image": "DfaM5yQRPRk.jpg",
+  "tags": ["Chinesa", "Asiática", "Sopas", "Massa"],
+  "sources": [{ "name": "@yuqiiitang", "url": "https://www.instagram.com/reel/DfaM5yQRPRk/" }],
+  "info": ["1 taça", "~10 min"],
+  "intro": "O clássico de Xangai: um caldo instantâneo feito na própria taça com soja, óleo de sésamo, banha e cebolinho, derretidos com a água quente da massa. Por cima, um ovo estrelado.",
+  "ingredients": [
+    { "group": "Ingredientes", "items": [
+      "2 c. sopa de molho de soja claro",
+      "½ c. sopa de molho de soja escuro",
+      "1 c. chá de óleo de sésamo",
+      "½ c. chá de MSG",
+      "½ c. chá de açúcar",
+      "¼–½ c. chá de pimenta branca moída",
+      "1 c. chá de banha",
+      "2–3 cebolinhos picados",
+      "1 ovo estrelado",
+      "Massa a gosto (1 dose)"
+    ]}
+  ],
+  "steps": [
+    "Coze a massa como indica o pacote. Guarda a água quente da cozedura.",
+    "Numa taça grande, junta os dois molhos de soja, o óleo de sésamo, o MSG, o açúcar, a pimenta branca, a banha e metade do cebolinho.",
+    "Deita devagar 3–4 conchas da água quente da massa e mexe até a banha derreter e ficar um caldo aromático.",
+    "Junta a massa e envolve com cuidado.",
+    "Põe o ovo estrelado e o resto do cebolinho por cima."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}
