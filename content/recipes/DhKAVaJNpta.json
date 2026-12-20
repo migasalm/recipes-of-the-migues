@@ -1,0 +1,37 @@
+{
+  "id": "DhKAVaJNpta",
+  "title": "Pot roast (acém estufado no forno com molho do tacho)",
+  "image": "DhKAVaJNpta.jpg",
+  "tags": ["Vaca"],
+  "estimated": "Quantidades estimadas",
+  "sources": [{ "name": "@leah.karakay", "url": "https://www.instagram.com/reel/DhKAVaJNpta/" }],
+  "warning": "A autora não dá quantidades. As que estão aqui são para um acém de ~1,5 kg (6 pessoas). Ela usou uma bebida de ananás com álcool (Spiked Pineapple) como líquido; caldo de carne é o mais habitual.",
+  "info": ["~6 pessoas", "~3h30 (quase tudo no forno)", "Tacho de ferro com tampa"],
+  "intro": "O jantar de família americano: um bloco de acém bem selado e estufado 3 horas no forno com cenoura, aipo e cebola até desfazer, servido sobre puré de batata com um molho feito no próprio tacho.",
+  "ingredients": [
+    { "group": "Ingredientes", "items": [
+      "1 acém inteiro (chuck roast) de ~1,5 kg",
+      "Sal, pimenta e alho em pó, com generosidade",
+      "2 c. sopa de óleo de abacate (ou outro óleo para selar)",
+      "4 cenouras em pedaços grandes",
+      "3 talos de aipo em pedaços",
+      "2 cebolas amarelas em pedaços grandes",
+      "~500 ml de caldo de carne (ou outro líquido)",
+      "2–3 c. sopa de farinha, para engrossar o molho",
+      "Puré de batata para servir"
+    ]}
+  ],
+  "steps": [
+    "Aquece o forno a 175 °C. Tempera bem a carne.",
+    "Aquece o óleo num tacho de ferro em lume médio-alto e sela a carne de todos os lados até ganhar uma crosta castanha. Tira-a para um prato.",
+    "No mesmo tacho, com os sucos que ficaram, junta a cebola, a cenoura e o aipo e salteia um pouco.",
+    "Junta o líquido e raspa bem o fundo para soltar o tostado.",
+    "Volta a pôr a carne no meio dos legumes, tapa bem e leva ao forno 3 h, até a carne se desfazer só com um garfo.",
+    "Tira a carne. Coa o líquido (ou separa-o dos legumes) para um tacho pequeno, junta a farinha a mexer com uma vara em lume médio e deixa ferver devagar até ficar um molho espesso.",
+    "Serve: puré de batata no prato, um bom pedaço de carne por cima e bastante molho."
+  ],
+  "tip": "Para o molho não ganhar grumos, desfaz primeiro a farinha num pouco de líquido frio e só depois junta ao tacho.",
+  "notes": [],
+  "variants": [],
+  "logs": []
+}
