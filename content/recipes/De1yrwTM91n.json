@@ -1,0 +1,51 @@
+{
+  "id": "De1yrwTM91n",
+  "title": "Mini lahmacun (\"fındık lahmacun\")",
+  "image": "De1yrwTM91n.jpg",
+  "tags": ["Turca", "Vaca"],
+  "sources": [{ "name": "@tatlimutfagimiz", "url": "https://www.instagram.com/reel/De1yrwTM91n/" }],
+  "info": ["~30 mini lahmacun", "~1 h + levedar", "Forno a 250 °C"],
+  "warning": "Traduzida do turco. As medidas originais são em copos e colheres turcas; converti-as (1 copo de água ≈ 200 ml, 1 copo de chá ≈ 100 ml). O tempo de levedar não vem na receita: conta com ~1 h, até a massa dobrar.",
+  "intro": "Lahmacun pequenos, do tamanho de uma noz quando são bolas de massa: massa fofa de leite e azeite, esticada fininha e coberta com carne picada crua misturada com cebola, tomate, pimento, salsa, massa de pimento e malagueta. Come-se com limão espremido por cima e um ayran fresco.",
+  "ingredients": [
+    { "group": "Massa", "items": [
+      "300 ml de água morna",
+      "100 ml de leite",
+      "~40 ml de óleo",
+      "1 c. sobremesa de fermento seco instantâneo (ou ¼ de cubo de fermento fresco)",
+      "1 c. sobremesa de sal",
+      "~600–660 g de farinha (junta aos poucos)"
+    ]},
+    { "group": "Cobertura", "items": [
+      "250 g de carne picada (vaca, ou vaca e borrego)",
+      "2 cebolas pequenas",
+      "1 tomate grande",
+      "1 pimento vermelho grande (tipo kapia)",
+      "Um punhado de salsa",
+      "2 dentes de alho (opcional; elas não usaram)",
+      "1 c. sopa de massa de pimento (biber salçası)",
+      "1 c. sopa de concentrado de tomate",
+      "~80 ml de óleo",
+      "~40 ml de água",
+      "1 c. sobremesa de sal",
+      "1½ c. sobremesa de pimentão-doce",
+      "1½ c. sobremesa de flocos de malagueta tipo Alepo (pul biber; mais se gostares picante)"
+    ]},
+    { "group": "Para servir", "items": [
+      "Limão",
+      "Salsa e cebola roxa (opcional)",
+      "Ayran ou iogurte (opcional)"
+    ]}
+  ],
+  "steps": [
+    "Mistura numa taça todos os ingredientes da massa menos a farinha. Junta a farinha aos poucos e amassa até ficar uma massa macia. Tapa e deixa levedar (~1 h, até dobrar).",
+    "Tritura os legumes, a salsa e o alho (se usares) na picadora. Junta a carne, as duas massas de pimento e tomate, o óleo, a água e os temperos e mistura muito bem.",
+    "Aquece o forno a 250 °C (ou usa pedra de forno).",
+    "Divide a massa em bolinhas do tamanho de uma noz. Estica cada uma bem fininha e espalha uma camada fina de cobertura por cima, até às bordas.",
+    "Coze no forno bem quente até a massa estar dourada por baixo e a carne cozinhada (~6–8 min, conforme o forno).",
+    "Serve com limão espremido por cima."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}
