@@ -1,0 +1,57 @@
+{
+  "id": "DhLWxY2x4An",
+  "title": "Cubano (sandes cubana com porco mojo)",
+  "image": "DhLWxY2x4An.jpg",
+  "tags": ["Cubana", "Porco"],
+  "estimated": "Quantidades estimadas",
+  "sources": [{ "name": "@dylannobert", "url": "https://www.instagram.com/reel/DhLWxY2x4An/" }],
+  "warning": "O autor só pôs a versão resumida, sem quantidades; a completa está no site dele, que não consegui abrir. As quantidades aqui são minhas, para ~1,5 kg de porco (dá para 6–8 sandes e sobra porco).",
+  "info": ["6–8 sandes", "Marinada 12–24 h + 8–10 h na slow cooker", "Slow cooker e frigideira pesada"],
+  "intro": "A sandes de Tampa e Miami: pá de porco marinada em mojo (laranja, lima, alho, orégãos e cominhos) e cozida devagar até desfazer, com fiambre, queijo suíço, pickles e mostarda amarela, em pão cubano prensado na frigideira com manteiga até ficar estaladiço.",
+  "ingredients": [
+    { "group": "Marinada mojo", "items": [
+      "~1,5 kg de pá ou cachaço de porco sem osso",
+      "240 ml de sumo de laranja (de laranja amarga, se conseguires)",
+      "120 ml de sumo de lima",
+      "60 ml de azeite",
+      "8–10 dentes de alho esmagados",
+      "2 c. chá de sal",
+      "1 c. chá de pimenta preta",
+      "2 c. chá de orégãos secos",
+      "2 c. chá de cominhos",
+      "1 cebola às fatias",
+      "3 folhas de louro"
+    ]},
+    { "group": "Pão cubano (opcional)", "items": [
+      "500 g de farinha de pão (forte)",
+      "~320 ml de água morna",
+      "1 c. sopa de açúcar",
+      "2 c. chá de sal",
+      "7 g de fermento seco",
+      "30 g de banha (ou manteiga)",
+      "Alternativa: baguete ou pão italiano macio"
+    ]},
+    { "group": "Por sandes", "items": [
+      "~¼ de pão comprido, aberto ao meio",
+      "Mostarda amarela",
+      "4 fatias de queijo suíço (emmental)",
+      "~80 g de porco mojo às fatias ou desfiado",
+      "3–4 fatias de fiambre",
+      "Pickles de pepino às rodelas",
+      "Manteiga para o exterior"
+    ]}
+  ],
+  "steps": [
+    "Mojo: bate todos os ingredientes da marinada menos o porco. Faz cortes na carne, mergulha-a toda na marinada, tapa e deixa 12–24 h no frigorífico.",
+    "Põe o porco e toda a marinada na slow cooker. Coze 8–10 h em lume brando (o ideal) ou 5–6 h em alto, até desfazer. Corta às fatias (o tradicional) ou desfia.",
+    "Opcional mas recomendado: reduz parte do líquido num tacho e envolve o porco nele. Também dá para molhar a sandes.",
+    "Pão (opcional): ativa o fermento na água com o açúcar, junta a farinha e o sal, amassa, junta a banha e amassa até ficar lisa. Deixa levedar 1–1h30. Faz pães compridos, deixa levedar mais 30–45 min, dá um corte em cima e coze a 220 °C com vapor 18–22 min, até dourar.",
+    "Aquece o fiambre numa frigideira em lume médio, 1 min de cada lado.",
+    "Monta: pão, mostarda, queijo, porco, fiambre, pickles, mais queijo, mais mostarda e a outra metade do pão.",
+    "Barra o exterior com manteiga e prensa numa frigideira (com outra pesada por cima) ou numa máquina de panini, em lume médio, 3–5 min de cada lado, até ficar estaladiço, achatado e com o queijo derretido.",
+    "Corta e come logo, se quiseres a molhar no líquido reduzido."
+  ],
+  "notes": [],
+  "variants": [],
+  "logs": []
+}
